@@ -1,0 +1,7 @@
+{
+  "id": "planetary-gear",
+  "repo": "barry941105-ctrl/Solidcraft-planetary-gear-0.1.2",
+  "asset_pattern": "planetary-gear-0.1.2.zip",
+  "package_dir": "planetary-gear",
+  "translation": "translations/planetary-gear.zh-CN.json"
+}

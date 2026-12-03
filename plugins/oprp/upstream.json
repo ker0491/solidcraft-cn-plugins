@@ -1,0 +1,7 @@
+{
+  "id": "oprp",
+  "repo": "MisterMakerNL/OpenSourceCAD.nl-Pattern-Finder",
+  "asset_pattern": "oprp.zip",
+  "package_dir": ".",
+  "translation": "translations/oprp.zh-CN.json"
+}

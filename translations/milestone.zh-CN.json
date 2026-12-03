@@ -1,0 +1,19 @@
+{
+  "_meta": {
+    "locale": "zh-CN",
+    "revision": 1,
+    "upstream": "LMoesman/solidcraft-milestone"
+  },
+  "strings": {
+    "name": "里程碑",
+    "description": "将当前设计保存为 design/versions 中带编号的里程碑，并写入 CHANGELOG.md 条目；将其实体导出为以里程碑命名的 3MF 文件，并在面板中显示最近的里程碑。",
+    "entries.save-milestone.input_schema.note.title": "更改了什么？",
+    "entries.save-milestone.input_schema.note.description": "以下一个版本号保存到 design/versions，并写入 CHANGELOG.md。设计自身的文件不会被修改：请用 Cmd+S 保存。",
+    "entries.save-milestone.input_schema.export.title": "导出 3MF",
+    "entries.save-milestone.input_schema.export.description": "同时将所选实体导出到 exports/，命名为 <Project>-v<N>-<Body>.3mf，使用该里程碑的版本号。",
+    "entries.save-milestone.input_schema.bodies.title": "实体",
+    "entries.save-milestone.input_schema.bodies.description": "要导出的实体，每个生成一个 3MF 文件。",
+    "entries.export-parts.input_schema.bodies.title": "实体",
+    "entries.export-parts.input_schema.bodies.description": "将所选实体导出到 exports/，命名为 <Project>-v<N>-<Body>.3mf，使用最近里程碑的版本号。"
+  }
+}

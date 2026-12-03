@@ -1,0 +1,7 @@
+{
+  "id": "revmesh-convert",
+  "repo": "stritti/revmesh",
+  "asset_pattern": "revmesh-convert-0.6.0-de.zip",
+  "package_dir": ".",
+  "translation": "translations/revmesh-convert.zh-CN.json"
+}

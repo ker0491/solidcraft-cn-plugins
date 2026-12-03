@@ -1,0 +1,7 @@
+{
+  "id": "solidcraft-parasolid",
+  "repo": "41Opty41/solidcraft-parasolid",
+  "asset_pattern": "solidcraft-parasolid-0.3.1.zip",
+  "package_dir": ".",
+  "translation": "translations/solidcraft-parasolid.zh-CN.json"
+}

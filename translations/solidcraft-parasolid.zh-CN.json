@@ -1,0 +1,13 @@
+{
+  "_meta": {
+    "locale": "zh-CN",
+    "revision": 1,
+    "upstream": "41Opty41/solidcraft-parasolid"
+  },
+  "strings": {
+    "name": "Parasolid XT 导入器",
+    "description": "由 xtopen 驱动的独立 Parasolid XT（.x_b、.x_t、.x_p）与 Siemens NX（.prt）B-rep 导入器。",
+    "entries.import.input_schema.schema.title": "STEP 模式",
+    "entries.import.input_schema.units.title": "单位"
+  }
+}

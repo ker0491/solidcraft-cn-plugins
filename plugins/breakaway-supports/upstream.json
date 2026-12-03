@@ -1,0 +1,7 @@
+{
+  "id": "breakaway-supports",
+  "repo": "oxidized-elias/solidcraft-plugins",
+  "asset_pattern": "breakaway-supports.zip",
+  "package_dir": ".",
+  "translation": "translations/breakaway-supports.zh-CN.json"
+}

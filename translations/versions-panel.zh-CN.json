@@ -1,0 +1,25 @@
+{
+  "_meta": {
+    "locale": "zh-CN",
+    "revision": 1,
+    "upstream": "Rechooo/versions-history"
+  },
+  "strings": {
+    "name": "版本历史",
+    "description": "在原生“版本”面板中保存、编辑和打开带时间戳与备注的命名设计快照。",
+    "entries.save-version.input_schema.name.title": "版本名称",
+    "entries.save-version.input_schema.name.description": "可选。留空则自动命名为 <Design> v1、v2、v3……",
+    "entries.save-version.input_schema.note.title": "备注",
+    "entries.save-version.input_schema.note.description": "可选：此快照的更改说明。",
+    "entries.open-version.input_schema.id.title": "版本 ID",
+    "entries.open-version.input_schema.id.description": "要在新标签页中只读打开的版本 ID。",
+    "entries.update-version.input_schema.name.title": "版本名称",
+    "entries.update-version.input_schema.name.description": "留空则重置为 <Design> vN。",
+    "entries.update-version.input_schema.note.title": "备注",
+    "entries.update-version.input_schema.note.description": "此快照的完整备注。",
+    "entries.update-version.input_schema.remove.title": "从列表中移除",
+    "entries.update-version.input_schema.remove.description": "在面板中隐藏此版本（.sc 文件仍安全保存在磁盘上）。",
+    "entries.set-timezone.input_schema.tz_offset_hours.title": "时区偏移（与 UTC 的小时差）",
+    "entries.set-timezone.input_schema.tz_offset_hours.description": "SolidCraft 插件只能获取 UTC 时间。例如填 1 表示 UTC+1，填 -5 表示 UTC-5。"
+  }
+}

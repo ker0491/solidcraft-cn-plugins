@@ -1,0 +1,18 @@
+{
+  "_meta": {
+    "locale": "zh-CN",
+    "revision": 1,
+    "upstream": "oxidized-elias/solidcraft-plugins"
+  },
+  "strings": {
+    "name": "直线导轨",
+    "description": "生成 MGN 直线导轨及可选的滑块。长度单位为毫米。",
+    "entries.rail.input_schema.type.title": "导轨类型",
+    "entries.rail.input_schema.length.title": "长度（mm）",
+    "entries.rail.input_schema.block.title": "滑块",
+    "entries.rail.input_schema.surface.title": "安装面（可选）",
+    "entries.rail.input_schema.surface.description": "选择一个平面。导轨从所选点开始，并沿该面的方向延伸。",
+    "entries.rail.input_schema.lines.title": "在两条边之间居中（可选）",
+    "entries.rail.input_schema.lines.description": "选择两条平行的直边，使导轨居中并确定方向。"
+  }
+}

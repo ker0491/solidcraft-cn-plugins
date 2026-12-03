@@ -232,6 +232,294 @@
       "manifest_sha256": "9ed2776443d9024809a65a11af3549225d90339d8a8c147df7ee392de8bedb70",
       "wasm_sha256": "940e6591fc273e0026ed270e9f29c19131bf513c37a45217fcad47e93e792b57",
       "checked_at": "2026-11-24T12:39:24+00:00"
+    },
+    "aluminum-extrusions": {
+      "tag": "build-4570d36209bf9872ebbdd34ba9bd2dc635d164ab",
+      "asset": "aluminum-extrusions.zip",
+      "asset_sha256": "19e23c75261b483eaafcacec8ada5fbf70851727f5c555c609daf07872867311",
+      "manifest_sha256": "ac26c2522fa26fdc3d2c994939d83353a43e14c4505c90695d139888efe3b6f6",
+      "wasm_sha256": "3cf826dc7a81bf2498f6430ba2a12427f92dafd4c7c35654c217e8f6b9bf885c",
+      "checked_at": "2026-12-03T02:06:10+00:00"
+    },
+    "autodesk-import": {
+      "tag": "v0.2.4",
+      "asset": "inventor-import.zip",
+      "asset_sha256": "8c09feeccab995f1713b83bd1bd170a1bc9181cb94c0cffb07eaef2a73acca8c",
+      "manifest_sha256": "91f301b034b76c36d465716e3705077349f8e41c42f73cf7221e319fbf06d66d",
+      "wasm_sha256": "65448cf9be6e8c36e625147795db4ead4128bac15683321f047b1e7bdff3679b",
+      "checked_at": "2026-12-03T02:06:29+00:00"
+    },
+    "belt-builder": {
+      "tag": "v0.4.0",
+      "asset": "BeltBuilder-0.4.0-install.zip",
+      "asset_sha256": "cd8d9343a350558c6d30026f460ccc5eababd0e94d967496886208a5527f3e98",
+      "manifest_sha256": "d495f0fedf3fb748f63a6eb576f29c923213118a8e678ca85e649042e14d9da1",
+      "wasm_sha256": "1c8e659daec56ecbf4ad68fcba43909158c40e7b93095793e53e8873b0ff4ac4",
+      "checked_at": "2026-12-03T02:06:33+00:00"
+    },
+    "breakaway-supports": {
+      "tag": "build-4570d36209bf9872ebbdd34ba9bd2dc635d164ab",
+      "asset": "breakaway-supports.zip",
+      "asset_sha256": "5d47f3581489e8e96539021e1b7f9b913087a37157e7f9687d27d95e9cc50107",
+      "manifest_sha256": "577c91549b3f476a81022a596b7e0e85b776a7d7bc8dc21c33d59d5cc1b8cf93",
+      "wasm_sha256": "b8fce170e4682ea9d78f91a31a0b44388242607a1b20100a882b937e2fc4f104",
+      "checked_at": "2026-12-03T02:06:44+00:00"
+    },
+    "button-generator": {
+      "tag": "v0.1.1",
+      "asset": "button-generator-0.1.1.zip",
+      "asset_sha256": "8dd2d27223ec12a03f43dc9870e6cff125d2af19313dafd182354c0e7d8c496d",
+      "manifest_sha256": "4474ba10f7afc81c34f2a706e75bc5984e59f3f4b720294066b30196fd12654c",
+      "wasm_sha256": "541eb41aeafcdfe78f3c0eadb39d10e32f6635d2221ed3ad74bfc89c7298d1b0",
+      "checked_at": "2026-12-03T02:06:48+00:00"
+    },
+    "cabinet-studio": {
+      "tag": "v0.12.0",
+      "asset": "cabinet-studio-0.12.0.zip",
+      "asset_sha256": "e96ba47c1610fe4ab7d114d2a94e4135f0c256b0753041dd4a7e8af914989646",
+      "manifest_sha256": "2fd38951f6076f5a35a21e06536b78be284d0ae87998c31c313be92325722008",
+      "wasm_sha256": "76b6a0a3c2292d6810b7d8b16b3a022b7c20b9ab7b48dc4f274ff97e2c13c78d",
+      "checked_at": "2026-12-03T02:06:54+00:00"
+    },
+    "code-maker": {
+      "tag": "v0.7.2",
+      "asset": "code-maker-0.7.2.zip",
+      "asset_sha256": "d11e7a4a12d7f3a972b87890cdd8e8b950a246c420541f7f7760b36fd13e14d2",
+      "manifest_sha256": "9bee98e7bfdce4bb121b16532a04f581f7a7219b38359dcedd9a0e900501936c",
+      "wasm_sha256": "354f9278e8e065688393dcf8e823fe1775795aa8df4d204cc20978f934fa66ed",
+      "checked_at": "2026-12-03T02:06:56+00:00"
+    },
+    "codemode": {
+      "tag": "v0.1.0",
+      "asset": "codemode.zip",
+      "asset_sha256": "62b7aa23b5ed7285674e675b0ab8fd79189585815352cd04a992cc585501226e",
+      "manifest_sha256": "63fe75bb6913276d688122634a503053d81db85047c33776653b8bcda526b557",
+      "wasm_sha256": "bb4b70d41399495aa273a0b9662b0d41c706bd747f238b0b0bccce662c170f6e",
+      "checked_at": "2026-12-03T02:07:04+00:00"
+    },
+    "configuration-batch-exporter": {
+      "tag": "v0.2.4",
+      "asset": "ConfigurationBatchExporter_0.2.4_Install.zip",
+      "asset_sha256": "f92d975ea31d3e6fd3b1aaaf2197f0c7740f83579f2b7557f60c1af00893447b",
+      "manifest_sha256": "acedb8872f10ce8d5092c34af047371b9f86d59c59728ea5119a4e0f9810b37d",
+      "wasm_sha256": "111fe5bcbd5e5b305c118c0440c7a17ff2953ebf467eea70c78ffb0063a0733a",
+      "checked_at": "2026-12-03T02:07:09+00:00"
+    },
+    "first-gear-maker": {
+      "tag": "v0.2.0",
+      "asset": "first-gear-maker-0.2.0.zip",
+      "asset_sha256": "8778f22495e95a47695d991b315b9f868d7e7dc622b2b44e97f07d690e3add84",
+      "manifest_sha256": "ef957b48238eb9ec4aabc4e199bd3f5d5558250e93677141348dfff389c65abb",
+      "wasm_sha256": "17c8b369b0bd29d964a3940ec61b73ca007777a3d7cb1f55823e85a4288f7133",
+      "checked_at": "2026-12-03T02:07:16+00:00"
+    },
+    "gear-kit": {
+      "tag": "v1.0.0",
+      "asset": "gear-kit-1.0.0.zip",
+      "asset_sha256": "c9f34f81fc9a3f81d0a1c662ba26afb04b56fb74e7a01c0986e7280351b5f5df",
+      "manifest_sha256": "203b825bfb10dcdab2729072fd3fe4a27e58190fc8bc1439cc63080cd500dd6a",
+      "wasm_sha256": "8f10952bbd1b09b6346ab2ca840a6322d17ebc39d475e8984691524b186816c6",
+      "checked_at": "2026-12-03T02:07:20+00:00"
+    },
+    "gearlab-configurator": {
+      "tag": "v0.6.0",
+      "asset": "gearlab-configurator-0.6.0.zip",
+      "asset_sha256": "1d255ba228dab395a16a9c54430339a539a98c3e4a3524f9488d0c19a825baf6",
+      "manifest_sha256": "0085fbeb2c4f3de62c29346181ec61d6e3bdc3bb8241c17f548863b3f39c67dc",
+      "wasm_sha256": "3790d6ae6bda84711a755f0a2257a00fb60bff9455e977a40b9ce0e043f96359",
+      "checked_at": "2026-12-03T02:07:24+00:00"
+    },
+    "gears": {
+      "tag": "v0.4.0",
+      "asset": "gears-0.4.0.zip",
+      "asset_sha256": "54f1359510dded52047b0fc8ca25f88e0e4d17761f6af411a61005244f953b27",
+      "manifest_sha256": "cffb99e3d8edb9728cd13b0ba664dee87e1662d58387e2753df720daed256308",
+      "wasm_sha256": "d0486c720dd59f216e7bf922bce30df452aa0d6d4a68aaf28c7a8a9118e93eb1",
+      "checked_at": "2026-12-03T02:07:35+00:00"
+    },
+    "heatset-insert": {
+      "tag": "build-4570d36209bf9872ebbdd34ba9bd2dc635d164ab",
+      "asset": "heatset-insert.zip",
+      "asset_sha256": "83c2eb254976a34a91a08b04c79658dbd6fbb0a8cfcd78f3a42f5a56595683ab",
+      "manifest_sha256": "e7027d1f41e13896a6551c5f9ff5a22375c3ed2934b555a4b2f8492a8dbed720",
+      "wasm_sha256": "a4821df6a07c969cf2d103ba13eaecdb56db97f234ef2ac49bcd14e452fbf895",
+      "checked_at": "2026-12-03T02:07:52+00:00"
+    },
+    "linear-rails": {
+      "tag": "build-4570d36209bf9872ebbdd34ba9bd2dc635d164ab",
+      "asset": "linear-rails.zip",
+      "asset_sha256": "ccc358824a732b8dd05d9bde645e2c8f312687e28bf7217745f68ec181ccebfb",
+      "manifest_sha256": "ba157178694ae449ef240a651bada2586d809455f94c9285b52459d6a1be774f",
+      "wasm_sha256": "2dcd75412f3f6ff161c2cb121c587b50a6670312b173599c946a4681fc268a70",
+      "checked_at": "2026-12-03T02:07:59+00:00"
+    },
+    "mesh-to-panels": {
+      "tag": "v1.0.0",
+      "asset": "mesh-to-panels.zip",
+      "asset_sha256": "239c6abe93076567042ed80306a3c27c7934f6a7884b13dc57b9f3cc3e90f454",
+      "manifest_sha256": "51b1aa550ca454e9454ac341b1efef2919089cf146f0ba452384b3e7cf82e6a3",
+      "wasm_sha256": "e795604a50c39569727c9c904afddaa782e9643d2a368a914e76bc13c68c104c",
+      "checked_at": "2026-12-03T02:08:06+00:00"
+    },
+    "milestone": {
+      "tag": "v0.7.0",
+      "asset": "milestone-0.7.0.zip",
+      "asset_sha256": "28d2e29824c0945f40c6db47b44eac7194ab9e4a384f49b0cffb6c02d97759bd",
+      "manifest_sha256": "72e9f6a24368a4faaf33cc015168d5df41f69c2ea3df070f073d0c8ecc7e38cb",
+      "wasm_sha256": "d47bb9ef327157bbafabb0c9480b5ff127441b35d3bc2afa11eee128b35a2e13",
+      "checked_at": "2026-12-03T02:08:13+00:00"
+    },
+    "obj-cage-importer": {
+      "tag": "v0.2.1",
+      "asset": "obj-cage-importer.zip",
+      "asset_sha256": "79227712143a183205d4ce8fabf91908ffbe128faf774dd4cf71fc03a604df72",
+      "manifest_sha256": "576996b78166feca63c29ec5ea65dd92c73a16a0204c6a3fdddbde5f0083bb48",
+      "wasm_sha256": "d342c451a8032f634689726a856fba1365a993692f6c0f1fc058df623f9a8c97",
+      "checked_at": "2026-12-03T02:08:19+00:00"
+    },
+    "oprp": {
+      "tag": "v0.6.7",
+      "asset": "oprp.zip",
+      "asset_sha256": "8e5e529143d04b40e9215bd095e6bdd49c0fbd64e2f98caa9d484a7939fde681",
+      "manifest_sha256": "d681edffc6377dffcda08188c918e8c73ac946f54826414adea493fb816a25e9",
+      "wasm_sha256": "8a3135c9c6466c80a45a528e53f9211ea91ec2b703da249c6bbdbbab7a15b752",
+      "checked_at": "2026-12-03T02:08:24+00:00"
+    },
+    "planetary-gear": {
+      "tag": "planetary-gear-0.1.2",
+      "asset": "planetary-gear-0.1.2.zip",
+      "asset_sha256": "8c751fd47b7ca27804b2ffa9fd969882e359fc59e32f757905a9d1a03950b10e",
+      "manifest_sha256": "abaa6d7cdc9853c7445c89d4a778958014c22f41e42f49f3d9f8fafdaa9ce0a8",
+      "wasm_sha256": "8684ba909f3784d1054fc835d624f178e3bdb62572a720e3d9014b25af0361e7",
+      "checked_at": "2026-12-03T02:08:27+00:00"
+    },
+    "revmesh": {
+      "tag": "v0.6.0",
+      "asset": "revmesh-0.6.0-de.zip",
+      "asset_sha256": "dac19dfb63660830bbabcc733ccbd5c4df3d6f40048244a2af5537052bbbe59e",
+      "manifest_sha256": "9839bdce70d23c323c413464086310a67367275ec6ac964cfd0592e947473594",
+      "wasm_sha256": "6fa317e38d4bf9d5441a8c449e5e348f27591356ad889b1bd588affc544de1d5",
+      "checked_at": "2026-12-03T02:08:32+00:00"
+    },
+    "revmesh-convert": {
+      "tag": "v0.6.0",
+      "asset": "revmesh-convert-0.6.0-de.zip",
+      "asset_sha256": "490f50fd308e1f2b0bec44b0c77ead103d7e094e0fef7b0704be8d385c563e94",
+      "manifest_sha256": "f69e5c5c1a6713a23d29fe5856032e3608c03c3bcb632ab75d8dec6125b5ef3c",
+      "wasm_sha256": "5ddc86c4ef140e1a06911073324ba1da571db074b843dd1b05c5da9b3dc6b1f6",
+      "checked_at": "2026-12-03T02:08:41+00:00"
+    },
+    "self-forming-threads": {
+      "tag": "v0.8.2",
+      "asset": "self-forming-threads-0.8.2.zip",
+      "asset_sha256": "967c9d953147325750f7e884a9f06366cb58610d2c6175f8bde80fef4290be2e",
+      "manifest_sha256": "9d879ad8ecce99da2d16c28b62161b1c5fe5426a0cceed4c2e97a512071a4562",
+      "wasm_sha256": "ddbb8cf21ec0d60d6d404ecf5bb5c671614be5707131fe937180d0189e62bedc",
+      "checked_at": "2026-12-03T02:08:45+00:00"
+    },
+    "shaper-origin-svg": {
+      "tag": "v0.2.1",
+      "asset": "shaper-origin-svg.zip",
+      "asset_sha256": "0d52ecd6a3f484f8f304dd4502e26b272f8817afd9a2a474c8beb63433dca078",
+      "manifest_sha256": "e8f468ca8bb54550bf9b50235a048f7deebdb125057ae699e1abc0013f0f7368",
+      "wasm_sha256": "4d7c2a6bdcbb089a3e6b3dbbfc9353116839bf85ae263d4e4aadb75c81d870bf",
+      "checked_at": "2026-12-03T02:08:52+00:00"
+    },
+    "skadis-enabler": {
+      "tag": "v1.5.2",
+      "asset": "skadis-enabler-1.5.2.zip",
+      "asset_sha256": "340eb107517864f320c6bcea93028ece31172b9ccc85a4d8b5d1ec13f8d53e8d",
+      "manifest_sha256": "8064e1ed5a3f2b4e967aa65d7fb439a33b25baba0587ab06a52018316bbe03fd",
+      "wasm_sha256": "191067c5ecdee4bf1d8039eb03787a0d3aed9c422b2284d6249baee74be8a9d9",
+      "checked_at": "2026-12-03T02:08:56+00:00"
+    },
+    "solidcraft-ipt-native": {
+      "tag": "v0.1.0",
+      "asset": "SolidCraft-IPT-Plugin-0.1.0.zip",
+      "asset_sha256": "61c0d23a69869bf2433d16c2e944d3aa18b76e8c6588504835b1489f5288aca9",
+      "manifest_sha256": "c7ddfa7bd078a5751b21ecb0412c2dd79efd4d1a4585550aefd3ed25bc2bf5e7",
+      "wasm_sha256": "8c307cee7800676172e8bf37ea4e9ddf1433ec7d7d7b5e2bb8e93ed488ecdd79",
+      "checked_at": "2026-12-03T02:09:14+00:00"
+    },
+    "solidcraft-parasolid": {
+      "tag": "v0.3.1",
+      "asset": "solidcraft-parasolid-0.3.1.zip",
+      "asset_sha256": "4970f355427f473d19127b645cde0f79fdeadffc93d0851db72e81dbce50fb44",
+      "manifest_sha256": "17bfed23b928ef2a486229c5413c2f01dd434a00f2515d92a3dbb56ff77986e6",
+      "wasm_sha256": "8a974f405d187cfa950c303b35bdcd3bc37aacd32295e07279e1637bc6a0aa93",
+      "checked_at": "2026-12-03T02:09:18+00:00"
+    },
+    "solidcraft-parasolid-export": {
+      "tag": "v0.3.1",
+      "asset": "solidcraft-parasolid-export-0.1.0.zip",
+      "asset_sha256": "44b6ad67985a43d2cb61bd658658bb37b4648e617ddcf77b26da83e7fbe70fba",
+      "manifest_sha256": "1600644acee9025e8007a144503352eb1785ada978693034ffc63ceadec11db8",
+      "wasm_sha256": "23e50e91869e8483bc1665e32fe84043335ffa4cce8dc290c5829771861e9095",
+      "checked_at": "2026-12-03T02:09:26+00:00"
+    },
+    "solidcraft-sprockets": {
+      "tag": "v0.2.0",
+      "asset": "solidcraft-sprockets-0.2.0.zip",
+      "asset_sha256": "aba6c5806a10c1439cbbb20f8920548cd76d8b04c962fa79d995a98c419e1be0",
+      "manifest_sha256": "2658281935acac0a9da612c9daaff9d47c3b0c03f82cd7b617bbef9515509da9",
+      "wasm_sha256": "caf539d7e4f1d2376a7f376d0923a33e1086abe1ab20a8142173622d4c5d91fb",
+      "checked_at": "2026-12-03T02:09:29+00:00"
+    },
+    "teardrop-holes": {
+      "tag": "v1.1.0",
+      "asset": "teardrop-holes-1.1.0.zip",
+      "asset_sha256": "b35fd79cf733f3f0c1a3645f209885a07044fa987d47693b48457960da278fb8",
+      "manifest_sha256": "e04ef84e6b7b2349a847ba2eddbb435bb417b34950c7990124f06c1aa1786a84",
+      "wasm_sha256": "570481a758df4cec939f268f07bb9ccd6cbe67004632569e1769f738f65b64a2",
+      "checked_at": "2026-12-03T02:09:42+00:00"
+    },
+    "topopt": {
+      "tag": "v0.12.2",
+      "asset": "topopt-0.12.2.zip",
+      "asset_sha256": "cfff22e2e20439889e862287eb1dabe3055b6b6031db1a1979497e70f59e083f",
+      "manifest_sha256": "a5054d9abc3e964f0130be94f8adfe6c17e1230508dc281f2affcdcb6e714997",
+      "wasm_sha256": "f19ce5434d923d9bf221c300974137b19cc65bbf006d078dcc555b295db7b006",
+      "checked_at": "2026-12-03T02:09:51+00:00"
+    },
+    "tubecraft": {
+      "tag": "v0.4.1",
+      "asset": "tubecraft-0.4.1.zip",
+      "asset_sha256": "297f83cb2ba2a5ba766961deff927aa9b9a7cf9e19db7037635d8f41ca29a90b",
+      "manifest_sha256": "28a85d17395535ff8d12d064235cd373d07354e266abb69e02c2b3c6a7726884",
+      "wasm_sha256": "fb6635fc7a4cbad01b3bb1e024e8c4004bc4f189dbf7c11e374cd83880630cd0",
+      "checked_at": "2026-12-03T02:09:58+00:00"
+    },
+    "versions-panel": {
+      "tag": "v0.5.3",
+      "asset": "versions-panel.zip",
+      "asset_sha256": "b2ea2b69d3cc1aa15fb05c01a7668a406b4e76fc3821d1acf928469a7ca6ef75",
+      "manifest_sha256": "0381aaa3cf0138221eb5a0432c64797aa86d42246342d60c6a84115971f39475",
+      "wasm_sha256": "b63bffaa2adfa44232bdfbd3a96709e00ddca65aae2d4ea1b2cc9a75a1a26f36",
+      "checked_at": "2026-12-03T02:10:05+00:00"
+    },
+    "wave-lattice-perforated-tube": {
+      "tag": "plugin-v0.1.0",
+      "asset": "wave-lattice-perforated-tube.zip",
+      "asset_sha256": "b41d0a1282de1ab49fc36e56f8fef12ec78da06a95d113ce281e58987f10d9f7",
+      "manifest_sha256": "ed5ca921d460c83c843f7be7541c593edcc71e9501c0e354e6ef04f2ce4c5b53",
+      "wasm_sha256": "483b7029dd5829abf3e94e5d66723511c2265d11b983a19e20fd77106a1ebfe4",
+      "checked_at": "2026-12-03T02:10:09+00:00"
+    },
+    "zahnrad": {
+      "tag": "v1.4.0",
+      "asset": "zahnrad-1.4.0.zip",
+      "asset_sha256": "fb5b9050ea6249ec75446b4b1dbd0e3374f71b8a7572261515722c4b7ec31193",
+      "manifest_sha256": "ff9fcb60351a72c716523c774a07347b1b26ce106cea20779566702e1561946c",
+      "wasm_sha256": "58696a6aa54b2f3571975ca7c5fe9f64cba9ba29be0255b21f1ba81308b134d1",
+      "checked_at": "2026-12-03T02:10:15+00:00"
+    },
+    "stacked-bridges": {
+      "tag": "v1.0.1",
+      "asset": "stacked-bridges-1.0.1.zip",
+      "asset_sha256": "bc8fe91a050cdad2ee8396108b72c6be073a88d1c8b346843298486a880037b0",
+      "manifest_sha256": "58440458dfeb6e55fd666bccb01f315bdcb887c8963006e82ad55645aefd0666",
+      "wasm_sha256": "169d81929eb3f61f72d30c4ffacdef0b13e12717ea43e11c7caea3a59d5d6260",
+      "checked_at": "2026-12-03T02:10:53+00:00"
     }
   }
 }

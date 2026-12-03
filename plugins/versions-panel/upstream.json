@@ -1,0 +1,7 @@
+{
+  "id": "versions-panel",
+  "repo": "Rechooo/versions-history",
+  "asset_pattern": "versions-panel.zip",
+  "package_dir": ".",
+  "translation": "translations/versions-panel.zh-CN.json"
+}

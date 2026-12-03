@@ -1,0 +1,7 @@
+{
+  "id": "zahnrad",
+  "repo": "Colpa1972/zahnrad-gear-generator",
+  "asset_pattern": "zahnrad-1.4.0.zip",
+  "package_dir": ".",
+  "translation": "translations/zahnrad.zh-CN.json"
+}

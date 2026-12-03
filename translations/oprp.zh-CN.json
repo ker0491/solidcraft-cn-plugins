@@ -1,0 +1,24 @@
+{
+  "_meta": {
+    "locale": "zh-CN",
+    "revision": 1,
+    "upstream": "MisterMakerNL/OpenSourceCAD.nl-Pattern-Finder"
+  },
+  "strings": {
+    "name": "OPRP 阵列识别插件（OpensourceCad.nl）",
+    "description": "测试版，由 OpensourceCad.nl 提供。查找呈行、网格、圆周重复排列或镜像的实体与已放置零件，并用真正的阵列和镜像特征替换它们。",
+    "entries.find.input_schema.min_count.title": "阵列中最少数量",
+    "entries.find.input_schema.min_count.description": "计入第一个；镜像总是成对。填 2 也会查找成对对象。",
+    "entries.find.input_schema.tolerance.title": "容差",
+    "entries.find.input_schema.mirrors.title": "查找镜像",
+    "entries.find.input_schema.mirrors.description": "查找关于垂直于 X、Y 或 Z 的平面的镜像",
+    "entries.find.input_schema.bolts.title": "识别螺栓",
+    "entries.find.input_schema.bolts.description": "也查找手工放置的螺栓、销等，即使其头部方向略有不同；“替换”会像第一个那样将它们对齐。",
+    "entries.replace.input_schema.row.title": "阵列编号",
+    "entries.replace.input_schema.row.description": "要替换的阵列编号，如 1,3；留空：所有阵列（使用上次“查找”的选项）。",
+    "entries.replace.input_schema.skip.title": "跳过",
+    "entries.replace.input_schema.skip.description": "未指定阵列编号时：要保留原样的阵列编号，如 2, 5。",
+    "entries.select.input_schema.row.title": "阵列行",
+    "entries.select.input_schema.row.description": "要选择的“阵列”面板中的行，如 1,3,u1。"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "id": "skadis-enabler",
+  "repo": "benoitjadinon/skadis-enabler",
+  "asset_pattern": "skadis-enabler-1.5.2.zip",
+  "package_dir": ".",
+  "translation": "translations/skadis-enabler.zh-CN.json"
+}

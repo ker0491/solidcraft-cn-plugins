@@ -1,0 +1,7 @@
+{
+  "id": "stacked-bridges",
+  "repo": "MarkusReichart/solidcraft-stacked-bridges",
+  "asset_pattern": "stacked-bridges-*.zip",
+  "package_dir": ".",
+  "translation": "translations/stacked-bridges.zh-CN.json"
+}

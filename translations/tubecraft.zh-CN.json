@@ -1,0 +1,11 @@
+{
+  "_meta": {
+    "locale": "zh-CN",
+    "revision": 1,
+    "upstream": "JPDoesDev/TubeCraft"
+  },
+  "strings": {
+    "name": "TubeCraft",
+    "description": "将草图中的直线和圆弧转换为弯曲、相贯切割和斜接的圆管，用于防滚架和管状框架。每次运行生成一根独立尺寸的管材，并按管激光切割的方式与设计中已有的管材相贯切割，齐平或垂直于管壁。"
+  }
+}

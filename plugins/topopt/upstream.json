@@ -1,0 +1,7 @@
+{
+  "id": "topopt",
+  "repo": "0ndrec/solidcraft-topopt",
+  "asset_pattern": "topopt-0.12.2.zip",
+  "package_dir": ".",
+  "translation": "translations/topopt.zh-CN.json"
+}

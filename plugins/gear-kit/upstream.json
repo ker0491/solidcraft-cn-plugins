@@ -1,0 +1,7 @@
+{
+  "id": "gear-kit",
+  "repo": "rob089/solidcraft-gear-kit",
+  "asset_pattern": "gear-kit-1.0.0.zip",
+  "package_dir": "gear-kit",
+  "translation": "translations/gear-kit.zh-CN.json"
+}

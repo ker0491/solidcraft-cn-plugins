@@ -1,0 +1,13 @@
+{
+  "_meta": {
+    "locale": "zh-CN",
+    "revision": 1,
+    "upstream": "stritti/revmesh"
+  },
+  "strings": {
+    "name": "revmesh",
+    "description": "将 STL、OBJ 和 PLY 网格作为可编辑结构打开：将板、孔和圆角识别为参数化历史，其余部分保留为网格。需与 revmesh-convert 一起安装。https://github.com/stritti/revmesh",
+    "entries.stl.input_schema.units.title": "单位",
+    "entries.stl.input_schema.units.description": "网格文件不带单位，默认按 mm 处理；inch：按英寸读取文件并换算为毫米。"
+  }
+}

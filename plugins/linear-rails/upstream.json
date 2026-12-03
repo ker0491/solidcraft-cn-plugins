@@ -1,0 +1,7 @@
+{
+  "id": "linear-rails",
+  "repo": "oxidized-elias/solidcraft-plugins",
+  "asset_pattern": "linear-rails.zip",
+  "package_dir": ".",
+  "translation": "translations/linear-rails.zh-CN.json"
+}

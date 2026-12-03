@@ -1,0 +1,31 @@
+{
+  "_meta": {
+    "locale": "zh-CN",
+    "revision": 1,
+    "upstream": "Dthgrnds/wave-wall-tool"
+  },
+  "strings": {
+    "name": "波浪晶格穿孔管",
+    "description": "构建一种穿孔管，其管壁由层叠的波浪带组成：每层都打印为闭合环，每个间隙处有一小段桥接。",
+    "entries.tube.input_schema.outer_diameter.title": "外径",
+    "entries.tube.input_schema.outer_diameter.description": "管子的外表面，位于外波峰的顶端。",
+    "entries.tube.input_schema.height.title": "高度",
+    "entries.tube.input_schema.height.description": "总高度，包括封闭的底壁和顶壁。",
+    "entries.tube.input_schema.line_width.title": "线宽",
+    "entries.tube.input_schema.line_width.description": "每条带的宽度。请使用挤出宽度的整数倍（1.2 mm = 2 × 0.6 或 3 × 0.4）。更宽的线可显著增强交叉点。",
+    "entries.tube.input_schema.max_gap.title": "最大间隙",
+    "entries.tube.input_schema.max_gap.description": "两条带之间最宽的开口。应小于管壁需阻挡的最小颗粒。",
+    "entries.tube.input_schema.waves_per_cm.title": "每厘米波数",
+    "entries.tube.input_schema.waves_per_cm.description": "沿带的波密度，按每圈整数波取整。波数越多，交叉点越多（更坚固），桥接越短。PETG 测试范围：0.6–1.0，推荐 0.75。",
+    "entries.tube.input_schema.band_height.title": "带高度",
+    "entries.tube.input_schema.band_height.description": "一条带的高度，即一排开口。带越低，开口面积越大。会被拉伸以使整条带填满区域。",
+    "entries.tube.input_schema.bottom_wall.title": "底壁",
+    "entries.tube.input_schema.bottom_wall.description": "底部的实心环，深度与管壁相同。0：带直接从热床开始。",
+    "entries.tube.input_schema.floor.title": "底板",
+    "entries.tube.input_schema.floor.description": "底壁内部的封闭圆盘。0：开口管。",
+    "entries.tube.input_schema.top_wall.title": "顶壁",
+    "entries.tube.input_schema.top_wall.description": "顶部的实心环，例如用于盖子或垫圈。0：管子以一条带结束。",
+    "entries.tube.input_schema.top_inset.title": "顶环内缩",
+    "entries.tube.input_schema.top_inset.description": "使顶环每侧变窄该数值，使波峰伸入其中而非触及边缘。"
+  }
+}

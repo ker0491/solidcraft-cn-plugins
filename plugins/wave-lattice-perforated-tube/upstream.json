@@ -1,0 +1,7 @@
+{
+  "id": "wave-lattice-perforated-tube",
+  "repo": "Dthgrnds/wave-wall-tool",
+  "asset_pattern": "wave-lattice-perforated-tube.zip",
+  "package_dir": "wave-lattice-perforated-tube",
+  "translation": "translations/wave-lattice-perforated-tube.zh-CN.json"
+}

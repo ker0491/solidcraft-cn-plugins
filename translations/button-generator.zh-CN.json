@@ -1,0 +1,29 @@
+{
+  "_meta": {
+    "locale": "zh-CN",
+    "revision": 1,
+    "upstream": "pro-d-e-v/solidcraft-plugin-button"
+  },
+  "strings": {
+    "name": "纽扣生成器",
+    "description": "在坐标原点创建参数化纽扣：圆形、椭圆、矩形、多边形及其他形状，孔可配置。",
+    "entries.button.input_schema.shape.title": "形状",
+    "entries.button.input_schema.shape.description": "纽扣的形状。",
+    "entries.button.input_schema.width.title": "宽度",
+    "entries.button.input_schema.width.description": "纽扣沿 X 的直径或宽度。",
+    "entries.button.input_schema.length.title": "长度",
+    "entries.button.input_schema.length.description": "纽扣沿 Y 的长度。圆形、正方形、三角形、六边形和多边形忽略此项。",
+    "entries.button.input_schema.corners.title": "角数",
+    "entries.button.input_schema.corners.description": "“多边形”形状的角数。",
+    "entries.button.input_schema.thickness.title": "厚度",
+    "entries.button.input_schema.thickness.description": "纽扣的厚度。",
+    "entries.button.input_schema.hole_count.title": "孔数",
+    "entries.button.input_schema.hole_count.description": "孔的数量：0 — 无孔，1 — 居中，2+ — 沿圆周均匀分布。",
+    "entries.button.input_schema.hole_diameter.title": "孔径",
+    "entries.button.input_schema.hole_diameter.description": "每个孔的直径。",
+    "entries.button.input_schema.hole_spacing.title": "距中心距离",
+    "entries.button.input_schema.hole_spacing.description": "从纽扣中心到孔中心的距离。两个孔时，为孔间距的一半。",
+    "entries.button.input_schema.name.title": "名称",
+    "entries.button.input_schema.name.description": "草图、拉伸和实体的名称。"
+  }
+}

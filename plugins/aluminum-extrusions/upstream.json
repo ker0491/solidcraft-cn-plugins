@@ -1,0 +1,7 @@
+{
+  "id": "aluminum-extrusions",
+  "repo": "oxidized-elias/solidcraft-plugins",
+  "asset_pattern": "aluminum-extrusions.zip",
+  "package_dir": ".",
+  "translation": "translations/aluminum-extrusions.zh-CN.json"
+}

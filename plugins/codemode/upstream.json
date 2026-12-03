@@ -1,0 +1,7 @@
+{
+  "id": "codemode",
+  "repo": "foah/solidcraft-code-mode",
+  "asset_pattern": "codemode.zip",
+  "package_dir": ".",
+  "translation": "translations/codemode.zh-CN.json"
+}

@@ -1,0 +1,7 @@
+{
+  "id": "self-forming-threads",
+  "repo": "VCMystic/SelfFormingThreadsAddon",
+  "asset_pattern": "self-forming-threads-0.8.2.zip",
+  "package_dir": ".",
+  "translation": "translations/self-forming-threads.zh-CN.json"
+}

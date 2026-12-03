@@ -1,0 +1,7 @@
+{
+  "id": "teardrop-holes",
+  "repo": "MarkusReichart/solidcraft-teardrop-holes",
+  "asset_pattern": "teardrop-holes-1.1.0.zip",
+  "package_dir": ".",
+  "translation": "translations/teardrop-holes.zh-CN.json"
+}

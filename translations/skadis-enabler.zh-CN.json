@@ -1,0 +1,34 @@
+{
+  "_meta": {
+    "locale": "zh-CN",
+    "revision": 1,
+    "upstream": "benoitjadinon/skadis-enabler"
+  },
+  "strings": {
+    "name": "Skådis 洞洞板助手",
+    "description": "用于 SolidCraft 的 Skådis 洞洞板生成器、槽切割器和挂钩安装工具。",
+    "entries.skadis-panel.input_schema.plane.description": "标准平面方向（XY：平放，XZ：竖直正面，YZ：竖直侧面）",
+    "entries.skadis-panel.input_schema.face.description": "可选：在视口中选择面或平面（覆盖平面下拉框）",
+    "entries.skadis-panel.input_schema.columns.description": "槽列数（水平方向）",
+    "entries.skadis-panel.input_schema.rows.description": "槽行数（垂直方向）",
+    "entries.skadis-panel.input_schema.thickness.description": "板厚，单位 mm（标准：5.0）",
+    "entries.skadis-panel.input_schema.corner_radius.description": "圆角半径，单位 mm（0 为尖角）",
+    "entries.skadis-panel.input_schema.padding_x.description": "板边到第一列槽的左右留白，单位 mm（默认：17.5）",
+    "entries.skadis-panel.input_schema.padding_y.description": "板边到第一行槽的上下留白，单位 mm（默认：12.5）",
+    "entries.skadis-panel.input_schema.angle.description": "板旋转角度，单位度（0、90、180、270）",
+    "entries.skadis-pegs.input_schema.face.description": "在视口中选择平面",
+    "entries.skadis-pegs.input_schema.columns.description": "挂钩列数（水平方向）",
+    "entries.skadis-pegs.input_schema.rows.description": "挂钩行数（垂直方向）",
+    "entries.skadis-pegs.input_schema.clearance.description": "配合间隙/缩放值，单位 mm，从尺寸中减去（默认：0.4 mm）",
+    "entries.skadis-pegs.input_schema.angle.description": "挂钩旋转角度，单位度（0：钩子朝上，90：朝右，180：朝下，270：朝左）",
+    "entries.skadis-pegs.input_schema.horizontal_offset.description": "沿面横向偏移，单位 mm",
+    "entries.skadis-pegs.input_schema.vertical_offset.description": "沿面纵向偏移，单位 mm",
+    "entries.skadis-pegs.input_schema.operation.description": "组合操作：“join”合并到零件，或“new”新建实体",
+    "entries.skadis-slots.input_schema.face.description": "在视口中选择平面",
+    "entries.skadis-slots.input_schema.columns.description": "槽列数（水平方向）",
+    "entries.skadis-slots.input_schema.rows.description": "槽行数（垂直方向）",
+    "entries.skadis-slots.input_schema.horizontal_offset.description": "沿面横向偏移，单位 mm（标准 Skådis 留白：17.5 mm）",
+    "entries.skadis-slots.input_schema.vertical_offset.description": "沿面纵向偏移，单位 mm（标准 Skådis 留白：12.5 mm）",
+    "entries.skadis-slots.input_schema.angle.description": "槽阵列旋转角度，单位度（0：竖直，90：水平）"
+  }
+}

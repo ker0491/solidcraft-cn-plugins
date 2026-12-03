@@ -1,0 +1,13 @@
+{
+  "_meta": {
+    "locale": "zh-CN",
+    "revision": 1,
+    "upstream": "AlpDmr/obj-cage-importer"
+  },
+  "strings": {
+    "name": "OBJ 网格框导入器",
+    "description": "将 OBJ 文件中的多边形网格框打开为可编辑的 Form，每个对象一个。",
+    "entries.open.input_schema.units.title": "文件中的 1 个单位代表",
+    "entries.open.input_schema.up.title": "文件中的向上轴"
+  }
+}

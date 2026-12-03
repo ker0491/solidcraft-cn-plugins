@@ -1,0 +1,7 @@
+{
+  "id": "milestone",
+  "repo": "LMoesman/solidcraft-milestone",
+  "asset_pattern": "milestone-0.7.0.zip",
+  "package_dir": ".",
+  "translation": "translations/milestone.zh-CN.json"
+}

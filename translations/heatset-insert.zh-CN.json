@@ -1,0 +1,18 @@
+{
+  "_meta": {
+    "locale": "zh-CN",
+    "revision": 1,
+    "upstream": "oxidized-elias/solidcraft-plugins"
+  },
+  "strings": {
+    "name": "热压螺母",
+    "description": "插入 CNC Kitchen 的 STEP 模型，并生成 M3.5 作为后备。",
+    "entries.insert.input_schema.flip.title": "翻转嵌件端面",
+    "entries.insert.input_schema.flip.description": "交换嵌件的两端，同时保持其在所选孔中的就位状态。",
+    "entries.insert.input_schema.hole.title": "孔（可选）",
+    "entries.insert.input_schema.hole.description": "在每个应放置嵌件的一端附近选择圆柱壁。孔必须位于零件中。",
+    "entries.insert.input_schema.size.title": "螺纹规格",
+    "entries.insert.input_schema.length.title": "长度（0 = 原始；缩放会改变螺距）",
+    "entries.insert.input_schema.variant.title": "变体"
+  }
+}

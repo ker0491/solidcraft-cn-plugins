@@ -1,0 +1,25 @@
+{
+  "_meta": {
+    "locale": "zh-CN",
+    "revision": 1,
+    "upstream": "Lamassafa/solidcraft-shaper-origin-plugin"
+  },
+  "strings": {
+    "name": "Shaper Origin SVG",
+    "description": "将平板零件导出为 Shaper Origin 的 SVG 切割文件：轮廓、通孔和凹槽，按颜色区分，并编码切割深度。",
+    "entries.svg.input_schema.face.title": "顶面",
+    "entries.svg.input_schema.face.description": "可选：铣刀切入的平面。留空则自动查找。",
+    "entries.svg.input_schema.side.title": "切割起始面",
+    "entries.svg.input_schema.side.description": "未选择面时，铣刀从哪一侧加工。自动模式选择带凹槽的一侧。",
+    "entries.svg.input_schema.bodies.title": "实体",
+    "entries.svg.input_schema.bodies.description": "可选：要导出的实体，并排布置。留空则导出所有可见实体。",
+    "entries.svg.input_schema.pockets.title": "包含凹槽",
+    "entries.svg.input_schema.pockets.description": "将凹槽底面导出为灰色凹槽切割，并带深度信息。",
+    "entries.svg.input_schema.extend_pockets.title": "以更深的切割贯穿凹槽",
+    "entries.svg.input_schema.extend_pockets.description": "按凹槽深度切割其整个开口，跨越所遇到的更深凹槽和孔，使圆刀在凹槽交叉处不残留材料。",
+    "entries.svg.input_schema.units.title": "文件单位",
+    "entries.svg.input_schema.tolerance.title": "曲线容差",
+    "entries.svg.input_schema.tolerance.description": "用直线段逼近圆弧和曲线的精度。",
+    "entries.svg.input_schema.spacing.title": "零件间距"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "_meta": {
+    "locale": "zh-CN",
+    "revision": 1,
+    "upstream": "Nomis91/solidcraft-ipt-importer"
+  },
+  "strings": {
+    "name": "Inventor IPT 导入器",
+    "description": "独立的 Inventor 零件导入器。在 SolidCraft 本地解码所选的 IPT 文件。",
+    "entries.convert.input_schema.allow_geometry_only.title": "仅在需要时保留实体几何"
+  }
+}

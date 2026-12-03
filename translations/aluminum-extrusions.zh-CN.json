@@ -1,0 +1,13 @@
+{
+  "_meta": {
+    "locale": "zh-CN",
+    "revision": 1,
+    "upstream": "oxidized-elias/solidcraft-plugins"
+  },
+  "strings": {
+    "name": "铝型材",
+    "description": "从内置型材库生成挤压型材。长度单位为毫米。",
+    "entries.extrusion.input_schema.profile.title": "型材",
+    "entries.extrusion.input_schema.length.title": "长度（mm）"
+  }
+}

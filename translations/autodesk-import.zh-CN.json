@@ -1,0 +1,16 @@
+{
+  "_meta": {
+    "locale": "zh-CN",
+    "revision": 1,
+    "upstream": "patrickiel/solidcraft-autodesk-import"
+  },
+  "strings": {
+    "name": "Inventor 导入器",
+    "description": "打开 Inventor 零件（.ipt）和装配体（.iam）。当特征历史能精确重建零件时予以保留；否则得到精确实体以及草图和参数。装配体中的零件遵循同样规则。",
+    "entries.open.input_schema.content.title": "特征历史",
+    "entries.open.input_schema.file_properties.title": "iProperties",
+    "entries.open.input_schema.file_properties.description": "除非选择“不导入”，否则每个 iProperty 都保存在 com.autodesk.inventor 下；零件旁边的 inventor-import.json 可更改映射。",
+    "entries.open.input_schema.status_colors.title": "按导入结果着色",
+    "entries.open.input_schema.status_colors.description": "绿色：特征历史与零件一致。黄色：未检查特征历史。橙色：精确实体，无特征历史。红色：特征历史与零件不一致。"
+  }
+}

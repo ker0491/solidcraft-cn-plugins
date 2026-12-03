@@ -1,0 +1,14 @@
+{
+  "_meta": {
+    "locale": "zh-CN",
+    "revision": 1,
+    "upstream": "satoshimiyagawa/solidcraft-config-batch-exporter"
+  },
+  "strings": {
+    "name": "配置批量导出器",
+    "description": "将当前设计的配置导出为单独的 STEP 文件。",
+    "entries.export.input_schema.scope.title": "配置范围",
+    "entries.export.input_schema.configurations.title": "配置名称或 #ID（用 | 分隔）",
+    "entries.export.input_schema.configurations.description": "用 | 或换行分隔完整名称或 #ID。示例：Default | #3"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "id": "obj-cage-importer",
+  "repo": "AlpDmr/obj-cage-importer",
+  "asset_pattern": "obj-cage-importer.zip",
+  "package_dir": ".",
+  "translation": "translations/obj-cage-importer.zh-CN.json"
+}

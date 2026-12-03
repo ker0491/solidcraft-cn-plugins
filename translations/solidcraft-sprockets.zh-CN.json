@@ -1,0 +1,35 @@
+{
+  "_meta": {
+    "locale": "zh-CN",
+    "revision": 1,
+    "upstream": "Yassine1120/solidcraft-sprockets"
+  },
+  "strings": {
+    "name": "链轮",
+    "description": "符合 ANSI、ISO 和 DIN 标准的滚子链链轮，支持圆形或方形孔以及可选键槽。",
+    "entries.make-sprocket.input_schema.standard.title": "标准",
+    "entries.make-sprocket.input_schema.standard.description": "链轮标准。用于选择链表和默认齿宽。A 系列涵盖 ANSI/ASME B29.1、ISO 606 A 和 DIN 8188；B 系列涵盖 ISO 606 B 和 DIN 8187。",
+    "entries.make-sprocket.input_schema.chain.title": "链条",
+    "entries.make-sprocket.input_schema.chain.description": "所选标准下的链条规格。选择“Custom”可自行输入节距和滚子尺寸。",
+    "entries.make-sprocket.input_schema.pitch.title": "节距",
+    "entries.make-sprocket.input_schema.pitch.description": "链条节距，中心到中心。用于自定义链条。",
+    "entries.make-sprocket.input_schema.roller_diameter.title": "滚子直径",
+    "entries.make-sprocket.input_schema.roller_diameter.description": "链条滚子的外径。用于自定义链条。",
+    "entries.make-sprocket.input_schema.teeth.title": "齿数",
+    "entries.make-sprocket.input_schema.teeth.description": "链轮的齿数",
+    "entries.make-sprocket.input_schema.face_width.title": "齿宽",
+    "entries.make-sprocket.input_schema.face_width.description": "链轮厚度。预设链条默认使用其标准齿宽（bf1）；自定义链条从 10 mm 开始。",
+    "entries.make-sprocket.input_schema.bore_shape.title": "孔形状",
+    "entries.make-sprocket.input_schema.bore_shape.description": "圆形或方形。尺寸为 0 表示无孔。",
+    "entries.make-sprocket.input_schema.bore_diameter.title": "孔径",
+    "entries.make-sprocket.input_schema.bore_diameter.description": "圆孔直径，0 表示无孔",
+    "entries.make-sprocket.input_schema.bore_side.title": "孔宽",
+    "entries.make-sprocket.input_schema.bore_side.description": "方孔边长，0 表示无孔",
+    "entries.make-sprocket.input_schema.keyway.title": "键槽",
+    "entries.make-sprocket.input_schema.keyway.description": "在圆孔的 +X 侧添加矩形键槽",
+    "entries.make-sprocket.input_schema.keyway_width.title": "键槽宽度",
+    "entries.make-sprocket.input_schema.keyway_width.description": "键槽的切向宽度",
+    "entries.make-sprocket.input_schema.keyway_depth.title": "键槽深度",
+    "entries.make-sprocket.input_schema.keyway_depth.description": "从孔壁向外的径向深度"
+  }
+}

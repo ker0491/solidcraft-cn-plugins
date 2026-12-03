@@ -1,0 +1,15 @@
+{
+  "_meta": {
+    "locale": "zh-CN",
+    "revision": 1,
+    "upstream": "41Opty41/solidcraft-parasolid"
+  },
+  "strings": {
+    "name": "Parasolid XT 导出器",
+    "description": "由 xtopen 驱动的独立 Parasolid XT（.x_b、.x_t）B-rep 导出插件。",
+    "entries.export-xb.input_schema.quality.title": "网格质量",
+    "entries.export-xb.input_schema.merge_coplanar.title": "合并共面面",
+    "entries.export-xt.input_schema.quality.title": "网格质量",
+    "entries.export-xt.input_schema.merge_coplanar.title": "合并共面面"
+  }
+}

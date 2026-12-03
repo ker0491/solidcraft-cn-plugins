@@ -1,0 +1,7 @@
+{
+  "id": "heatset-insert",
+  "repo": "oxidized-elias/solidcraft-plugins",
+  "asset_pattern": "heatset-insert.zip",
+  "package_dir": ".",
+  "translation": "translations/heatset-insert.zh-CN.json"
+}

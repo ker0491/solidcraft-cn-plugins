@@ -1,0 +1,26 @@
+{
+  "_meta": {
+    "locale": "zh-CN",
+    "revision": 1,
+    "upstream": "VCMystic/BeltBuilder"
+  },
+  "strings": {
+    "name": "BeltBuilder",
+    "description": "围绕匹配的同步带轮和背面惰轮构建同步带环。",
+    "entries.build.input_schema.route.title": "路径",
+    "entries.build.input_schema.pulleys.title": "带轮与惰轮",
+    "entries.build.input_schema.pulleys.description": "带惰轮时按“选择顺序”，沿环路逐项点击。在每个背面惰轮上点击光滑的外圆面。",
+    "entries.build.input_schema.width.title": "带宽（0 = 自动）",
+    "entries.build.input_schema.width.description": "自动适配带轮和惰轮的共同接触宽度。",
+    "entries.build.input_schema.profile.title": "带轮齿型",
+    "entries.build.input_schema.profile.description": "当 SolidCraft 几何无法区分节距相同的两种齿型时，请选择已知齿型。",
+    "entries.build.input_schema.detail.title": "几何",
+    "entries.idler.input_schema.diameter.title": "外径",
+    "entries.idler.input_schema.width.title": "滚轮宽度",
+    "entries.idler.input_schema.bore.title": "孔径（0 = 实心）",
+    "entries.idler.input_schema.plane.title": "滚轮平面",
+    "entries.idler.input_schema.x.title": "中心 X",
+    "entries.idler.input_schema.y.title": "中心 Y",
+    "entries.idler.input_schema.z.title": "中心 Z"
+  }
+}

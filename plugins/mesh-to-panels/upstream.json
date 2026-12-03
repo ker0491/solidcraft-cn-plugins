@@ -1,0 +1,7 @@
+{
+  "id": "mesh-to-panels",
+  "repo": "Lamassafa/solidcraft-mesh-to-panels-plugin",
+  "asset_pattern": "mesh-to-panels.zip",
+  "package_dir": ".",
+  "translation": "translations/mesh-to-panels.zh-CN.json"
+}

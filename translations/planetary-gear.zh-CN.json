@@ -1,0 +1,43 @@
+{
+  "_meta": {
+    "locale": "zh-CN",
+    "revision": 1,
+    "upstream": "barry941105-ctrl/Solidcraft-planetary-gear-0.1.2"
+  },
+  "strings": {
+    "name": "Planetary Gear 行星齿轮组",
+    "description": "渐开线行星齿轮组（外啮合异向、内啮合同向，旋向自动配对）：太阳轮 + N 个行星轮 + 内齿圈，一次生成整套（每个齿轮一个独立实体）。可设模数、压力角、齿数（三个齿数填两个，第三个自动补全）、行星轮数量、齿厚、直齿/斜齿/双斜齿、螺旋角与旋向、内齿圈外径、中心孔、齿侧间隙；结果里带各轮几何尺寸与两两传动比。",
+    "entries.planetary.input_schema.gear_form.title": "齿轮型式",
+    "entries.planetary.input_schema.gear_form.description": "直齿 / 斜齿 / 双斜齿（人字齿）；斜齿与双斜齿才用螺旋角与旋向",
+    "entries.planetary.input_schema.module.title": "模数 m",
+    "entries.planetary.input_schema.module.description": "分度圆直径 = 模数 × 齿数，三个齿轮共用",
+    "entries.planetary.input_schema.pressure_angle.title": "压力角 α",
+    "entries.planetary.input_schema.pressure_angle.description": "标准值 20°",
+    "entries.planetary.input_schema.face_width.title": "齿轮厚度 b",
+    "entries.planetary.input_schema.face_width.description": "三个齿轮的齿宽（沿轴线）",
+    "entries.planetary.input_schema.sun_teeth.title": "太阳轮齿数 Zs",
+    "entries.planetary.input_schema.sun_teeth.description": "三个齿数里填两个、第三个留 0 自动补全；填 0 时按 Zr = Zs + 2Zp 反推",
+    "entries.planetary.input_schema.planet_teeth.title": "行星轮齿数 Zp",
+    "entries.planetary.input_schema.planet_teeth.description": "填 0 时按 (Zr − Zs)/2 自动补全",
+    "entries.planetary.input_schema.ring_teeth.title": "内齿圈齿数 Zr",
+    "entries.planetary.input_schema.ring_teeth.description": "必须满足 Zr = Zs + 2Zp；填 0 时自动补全",
+    "entries.planetary.input_schema.planet_count.title": "行星轮数量 N",
+    "entries.planetary.input_schema.planet_count.description": "1 到 8；需要 (Zs+Zr)/N 为整数才能均布（默认 18/18/54 配 3 个正好）",
+    "entries.planetary.input_schema.helix_angle.title": "螺旋角 β",
+    "entries.planetary.input_schema.helix_angle.description": "斜齿 / 双斜齿用，5 到 45 度",
+    "entries.planetary.input_schema.hand.title": "旋向（太阳轮）",
+    "entries.planetary.input_schema.hand.description": "只填太阳轮旋向；行星轮自动取反向（外啮合异向），内齿圈取与行星轮同向（内啮合同向）。双斜齿是左右各半，此参数忽略",
+    "entries.planetary.input_schema.gap.title": "中间退刀槽宽（双斜齿）",
+    "entries.planetary.input_schema.gap.description": "双斜齿两段之间留的空刀槽，0 为直接对接",
+    "entries.planetary.input_schema.backlash.title": "齿侧间隙 j",
+    "entries.planetary.input_schema.backlash.description": "分度圆上齿厚的减小量（三个齿轮同时减薄），0 为无侧隙",
+    "entries.planetary.input_schema.bore_diameter.title": "中心孔直径",
+    "entries.planetary.input_schema.bore_diameter.description": "太阳轮与每个行星轮的中心孔（内齿圈不开孔），0 表示不开孔",
+    "entries.planetary.input_schema.ring_outer_diameter.title": "内齿圈外径",
+    "entries.planetary.input_schema.ring_outer_diameter.description": "0 = 按齿槽底直径 + 10 mm 自动取；至少要比齿槽底直径大 3 mm",
+    "entries.planetary.input_schema.addendum.title": "齿顶高系数 ha",
+    "entries.planetary.input_schema.addendum.description": "齿顶高 = ha × 模数",
+    "entries.planetary.input_schema.dedendum.title": "齿根高系数 hf",
+    "entries.planetary.input_schema.dedendum.description": "齿根高 = hf × 模数，标准 1.25"
+  }
+}

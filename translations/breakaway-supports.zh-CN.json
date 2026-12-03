@@ -1,0 +1,29 @@
+{
+  "_meta": {
+    "locale": "zh-CN",
+    "revision": 1,
+    "upstream": "oxidized-elias/solidcraft-plugins"
+  },
+  "strings": {
+    "name": "易断支撑",
+    "description": "在水平面下方生成带点状接触的空心支撑。",
+    "entries.generate.input_schema.faces.title": "要支撑的面",
+    "entries.generate.input_schema.faces.description": "选择一个或多个朝下的水平面。所有选中面必须处于同一高度。",
+    "entries.generate.input_schema.on_part.title": "允许支撑从零件上开始",
+    "entries.generate.input_schema.on_part.description": "允许支撑从模型的水平表面开始。关闭时，支撑从构建平台开始。",
+    "entries.generate.input_schema.spacing.title": "接触点间距（mm）",
+    "entries.generate.input_schema.spacing.description": "接触点之间的距离。值越小，接触点越多，可支撑更小的面，但可能更难拆除。",
+    "entries.generate.input_schema.diameter.title": "占地余量（mm）",
+    "entries.generate.input_schema.diameter.description": "在外部接触中心周围为支撑占地增加的总宽度。每侧延伸该值的一半。",
+    "entries.generate.input_schema.wall_thickness.title": "壳体壁厚（mm）",
+    "entries.generate.input_schema.wall_thickness.description": "空心支撑侧壁的厚度。占地宽度必须大于该值的两倍。",
+    "entries.generate.input_schema.bridge_thickness.title": "最小牺牲顶层厚度（mm）",
+    "entries.generate.input_schema.bridge_thickness.description": "接触点下方实心顶板的厚度。例如 1 mm 在 0.2 mm 层高下为五层。",
+    "entries.generate.input_schema.dot_diameter.title": "接触点直径（mm）",
+    "entries.generate.input_schema.dot_diameter.description": "支撑与零件之间每个小接触点的直径。较小的接触点更易剥离，但支撑力较弱。",
+    "entries.generate.input_schema.gap.title": "界面层高度（mm）",
+    "entries.generate.input_schema.gap.description": "支撑与零件之间接触点的高度。设为切片软件的层高；这不是空隙。",
+    "entries.generate.input_schema.side_clearance.title": "侧向间隙（mm）",
+    "entries.generate.input_schema.side_clearance.description": "支撑环绕零件时，模型壁周围的近似空间。"
+  }
+}

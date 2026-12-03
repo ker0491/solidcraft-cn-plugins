@@ -1,0 +1,7 @@
+{
+  "id": "shaper-origin-svg",
+  "repo": "Lamassafa/solidcraft-shaper-origin-plugin",
+  "asset_pattern": "shaper-origin-svg.zip",
+  "package_dir": ".",
+  "translation": "translations/shaper-origin-svg.zh-CN.json"
+}

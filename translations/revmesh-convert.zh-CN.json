@@ -1,0 +1,13 @@
+{
+  "_meta": {
+    "locale": "zh-CN",
+    "revision": 1,
+    "upstream": "stritti/revmesh"
+  },
+  "strings": {
+    "name": "revmesh-convert",
+    "description": "将当前设计中的网格实体就地转换为可编辑的参数化历史。需与 revmesh 导入器一起安装。https://github.com/stritti/revmesh",
+    "entries.convert.input_schema.body.title": "要转换的实体",
+    "entries.convert.input_schema.body.description": "就地转换的网格实体：会被识别出的参数化特征替换；若未识别到特征，则保留为网格。"
+  }
+}

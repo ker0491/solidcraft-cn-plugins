@@ -1,0 +1,7 @@
+{
+  "id": "code-maker",
+  "repo": "MMMatth/solidcraft-code-maker",
+  "asset_pattern": "code-maker-0.7.2.zip",
+  "package_dir": "code-maker",
+  "translation": "translations/code-maker.zh-CN.json"
+}

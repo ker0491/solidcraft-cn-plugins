@@ -1,0 +1,7 @@
+{
+  "id": "cabinet-studio",
+  "repo": "brendan779/CabinetStudioPlugin",
+  "asset_pattern": "cabinet-studio-0.12.0.zip",
+  "package_dir": ".",
+  "translation": "translations/cabinet-studio.zh-CN.json"
+}

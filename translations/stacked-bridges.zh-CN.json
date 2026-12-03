@@ -1,0 +1,21 @@
+{
+  "_meta": {
+    "locale": "zh-CN",
+    "revision": 1,
+    "upstream": "MarkusReichart/solidcraft-stacked-bridges"
+  },
+  "strings": {
+    "name": "堆叠桥接",
+    "description": "在沉孔或螺母槽的顶部下方添加薄桥接层，每层方向与下一层交叉，使上方的孔无需支撑即可打印。",
+    "entries.bridges.input_schema.faces.title": "凹槽",
+    "entries.bridges.input_schema.faces.description": "点击沉孔或螺母槽的顶面（孔周围朝下的平面），或其某个侧壁。可同时选择多个凹槽。",
+    "entries.bridges.input_schema.pattern.title": "图案",
+    "entries.bridges.input_schema.layer_height.title": "层高",
+    "entries.bridges.input_schema.layer_height.description": "切片软件的层高：每层桥接厚度为一层。",
+    "entries.bridges.input_schema.keep_seat.title": "加深凹槽",
+    "entries.bridges.input_schema.keep_seat.description": "开启：凹槽按桥接层的总高度加深，使螺钉头或螺母仍与原来一样深。关闭：桥接占用凹槽的该部分高度。",
+    "entries.bridges.input_schema.direction.title": "第一层桥接方向",
+    "entries.bridges.input_schema.direction.description": "改变第一层桥接的默认方向：圆形凹槽中沿 X（X 朝上时沿 Y），螺母槽中从平面到平面。",
+    "entries.bridges.input_schema.up.title": "打印方向（向上）"
+  }
+}

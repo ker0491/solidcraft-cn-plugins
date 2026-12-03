@@ -1,0 +1,7 @@
+{
+  "id": "first-gear-maker",
+  "repo": "ooISHoo/solidcraft-first-gear-maker",
+  "asset_pattern": "first-gear-maker-0.2.0.zip",
+  "package_dir": "first-gear-maker",
+  "translation": "translations/first-gear-maker.zh-CN.json"
+}

@@ -1,0 +1,7 @@
+{
+  "id": "solidcraft-ipt-native",
+  "repo": "Nomis91/solidcraft-ipt-importer",
+  "asset_pattern": "SolidCraft-IPT-Plugin-0.1.0.zip",
+  "package_dir": ".",
+  "translation": "translations/solidcraft-ipt-native.zh-CN.json"
+}

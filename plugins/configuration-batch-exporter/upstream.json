@@ -1,0 +1,7 @@
+{
+  "id": "configuration-batch-exporter",
+  "repo": "satoshimiyagawa/solidcraft-config-batch-exporter",
+  "asset_pattern": "ConfigurationBatchExporter_0.2.4_Install.zip",
+  "package_dir": ".",
+  "translation": "translations/configuration-batch-exporter.zh-CN.json"
+}

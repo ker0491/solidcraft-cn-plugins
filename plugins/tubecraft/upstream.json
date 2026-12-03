@@ -1,0 +1,7 @@
+{
+  "id": "tubecraft",
+  "repo": "JPDoesDev/TubeCraft",
+  "asset_pattern": "tubecraft-0.4.1.zip",
+  "package_dir": "tubecraft",
+  "translation": "translations/tubecraft.zh-CN.json"
+}

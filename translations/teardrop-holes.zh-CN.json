@@ -1,0 +1,26 @@
+{
+  "_meta": {
+    "locale": "zh-CN",
+    "revision": 1,
+    "upstream": "MarkusReichart/solidcraft-teardrop-holes"
+  },
+  "strings": {
+    "name": "水滴孔",
+    "description": "以水滴形或平顶水滴形轮廓切割水平孔，使其无需支撑即可打印。",
+    "entries.teardrop.input_schema.faces.title": "孔位置",
+    "entries.teardrop.input_schema.faces.description": "点击新孔起始的平面侧面（孔将垂直进入该面），或点击已有圆孔的壁，将其转换为同直径、同长度的水滴孔。",
+    "entries.teardrop.input_schema.diameter.title": "直径",
+    "entries.teardrop.input_schema.shape.title": "形状",
+    "entries.teardrop.input_schema.flat_top.title": "圆上方的平顶",
+    "entries.teardrop.input_schema.flat_top.description": "平顶高出圆孔的距离；0.2 到 0.4 mm 适合大多数打印机。",
+    "entries.teardrop.input_schema.flat_bottom.title": "平底",
+    "entries.teardrop.input_schema.flat_bottom.description": "同时将孔底部略微加宽：从悬垂角绘制直线至圆下方一点的平底，使孔在打印机压缩最低层的位置保持尺寸。",
+    "entries.teardrop.input_schema.bottom_gap.title": "圆下方的平底",
+    "entries.teardrop.input_schema.bottom_gap.description": "平底低于圆孔的距离；约为一个层高（0.2 到 0.3 mm），层高 0.1 mm 时取两倍。",
+    "entries.teardrop.input_schema.extent.title": "范围",
+    "entries.teardrop.input_schema.depth.title": "深度",
+    "entries.teardrop.input_schema.angle.title": "悬垂角",
+    "entries.teardrop.input_schema.angle.description": "尖顶与水平面的夹角；45 度在几乎所有打印机上都能成功打印。",
+    "entries.teardrop.input_schema.up.title": "打印方向（向上）"
+  }
+}

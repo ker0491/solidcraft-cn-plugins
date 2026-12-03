@@ -1,0 +1,7 @@
+{
+  "id": "belt-builder",
+  "repo": "VCMystic/BeltBuilder",
+  "asset_pattern": "BeltBuilder-0.4.0-install.zip",
+  "package_dir": ".",
+  "translation": "translations/belt-builder.zh-CN.json"
+}
