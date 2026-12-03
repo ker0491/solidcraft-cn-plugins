@@ -6,7 +6,7 @@
   },
   "strings": {
     "name": "3D 打印孔",
-    "description": "专为 3D 打印设计的孔。水滴形：选择草图圆后运行，每个孔上方会生成直径百分之几的小尖顶，防止水平孔顶部下垂。未选择对象时会绘制一个示例孔。",
+    "description": "无需支撑即可打印的孔：水滴形适用于水平孔，牺牲桥适用于倒置打印的沉孔。两者均保持参数化；未选中任何对象时，各自会生成一个示例孔。",
     "entries.teardrop.input_schema.apply_to_all.title": "应用于草图中的所有圆",
     "entries.teardrop.input_schema.apply_to_all.description": "关闭：仅转换选中的草图圆。开启：转换当前草图中所有非构造圆，无需选择。",
     "entries.teardrop.input_schema.up.title": "尖端方向",
@@ -16,6 +16,12 @@
     "entries.teardrop.input_schema.tip_extra_d.title": "圆上方尖端（直径百分比）",
     "entries.teardrop.input_schema.tip_extra_d.description": "尖端高出圆的距离，按直径的百分比计：孔的顶部会按此百分比增高。几个百分点即可弥补打印孔顶部下垂。",
     "entries.teardrop.input_schema.tip_height.title": "覆盖：尖端距圆心",
-    "entries.teardrop.input_schema.tip_height.description": "留空：尖端由“圆上方尖端（直径百分比）”决定。填写：改用从圆心（不是从圆）到尖端的距离，单位 mm，或表达式，其中 r 为半径、d 为直径，例如 d/2 + 0.3 mm，经典 45° 水滴孔可用 d*sqrt(2)/2。"
+    "entries.teardrop.input_schema.tip_height.description": "留空：尖端由“圆上方尖端（直径百分比）”决定。填写：改用从圆心（不是从圆）到尖端的距离，单位 mm，或表达式，其中 r 为半径、d 为直径，例如 d/2 + 0.3 mm，经典 45° 水滴孔可用 d*sqrt(2)/2。",
+    "entries.sacrificial-bridges.input_schema.bridge_height.title": "每级台阶高度",
+    "entries.sacrificial-bridges.input_schema.bridge_height.description": "每级桥接台阶的厚度：取打印层数的整数倍，例如 0.4 mm = 2 × 0.2 mm。可填长度或表达式（如参数 layer_h * 2）；该值会保留在切除特征中。",
+    "entries.sacrificial-bridges.input_schema.slot_angle.title": "槽方向（度）",
+    "entries.sacrificial-bridges.input_schema.slot_angle.description": "第一级台阶槽的方向，单位为度，从世界 X 轴投影到地板平面计算（地板朝 X 时为世界 Y）。第二级台阶的槽与之垂直。",
+    "entries.sacrificial-bridges.input_schema.third_step.title": "第三级台阶（八边形）",
+    "entries.sacrificial-bridges.input_schema.third_step.description": "增加第三级台阶，即围绕孔生成一个八边形，用于大孔：此时孔将从八边形而非正方形开始。"
   }
 }
