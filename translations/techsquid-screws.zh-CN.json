@@ -9,8 +9,6 @@
     "description": "基于 ISO 公制螺钉标准。选择已有孔位来安装螺钉，或选择草图点和圆生成螺钉及可选底孔。未选择任何对象时，在原点放置一枚螺钉。",
     "entries.make-screw.input_schema.create.title": "创建内容",
     "entries.make-screw.input_schema.create.description": "仅螺钉：只生成螺钉，未选择对象时在原点。螺钉和孔：在每个选定点下方的零件上钻孔。仅孔：只钻孔，不生成螺钉。",
-    "entries.make-screw.input_schema.custom_size.title": "自定义规格",
-    "entries.make-screw.input_schema.custom_size.description": "可选。替代尺寸字段的公制规格，例如 M8x1 或 M3.5x0.6。若所选头部没有该规格的标准，请同时填写自定义头部直径和自定义头部高度。",
     "entries.make-screw.input_schema.drive.title": "驱动槽",
     "entries.make-screw.input_schema.drive.description": "标准模式按所选头部切削常见驱动槽：内六角用于内六角圆柱头、半圆头和沉头螺钉及紧定螺钉；十字槽用于盘头和 M3 以下沉头；一字槽用于圆柱头；六角头无槽。除填写驱动槽尺寸外，均按标准确定尺寸。",
     "entries.make-screw.input_schema.drive_size.title": "驱动槽尺寸",
@@ -36,6 +34,8 @@
     "entries.make-screw.input_schema.thread_modeled.title": "建模螺纹",
     "entries.make-screw.input_schema.thread_modeled.description": "在杆部切削螺纹轮廓。关闭时保留装饰螺纹，重建更快。",
     "entries.make-screw.input_schema.tip.title": "尖端",
-    "entries.make-screw.input_schema.tip.description": "平端为方形端面；紧定螺钉上为 ISO 4026 平端：45° 倒角至较小平面。尖端为自攻螺旋端，计入长度。杯端为端面 120° 凹坑；紧定螺钉上为 ISO 4029 杯端，外侧倒角至边缘。"
+    "entries.make-screw.input_schema.tip.description": "平端为方形端面；紧定螺钉上为 ISO 4026 平端：45° 倒角至较小平面。尖端为自攻螺旋端，计入长度。杯端为端面 120° 凹坑；紧定螺钉上为 ISO 4029 杯端，外侧倒角至边缘。",
+    "entries.make-screw.input_schema.typed_size.title": "自定义规格",
+    "entries.make-screw.input_schema.typed_size.description": "公制规格，例如 M8x1 或 M3.5x0.6。若所选头部没有该规格的标准，请同时填写自定义头部直径和自定义头部高度。"
   }
 }

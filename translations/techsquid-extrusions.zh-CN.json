@@ -11,12 +11,9 @@
     "entries.make-extrusion.input_schema.end_taps.description": "将所选端的所有孔攻 M5 螺纹，深 12 mm。固定长度模式下起点为放置点，草图驱动模式下为源直线起点。",
     "entries.make-extrusion.input_schema.hole_face.title": "开孔面",
     "entries.make-extrusion.input_schema.hole_face.description": "螺钉攻入的面，用于未指定面的孔：+Y 和 -Y 为型材高度方向的两端，+X 和 -X 为宽度方向的两端。带两个槽的面会在每个槽各开一个孔。",
-    "entries.make-extrusion.input_schema.holes.title": "螺钉孔",
-    "entries.make-extrusion.input_schema.holes.description": "可选的 M5 螺钉孔距离（mm），例如 10、290。从起点量起，草图驱动模式下从“孔起点”所选的那端量起。每处切一个 9.5 mm 的操作孔和一个 5.5 mm 间隙孔。面名称适用于其后的距离：+X 10、290 -Y 150。",
     "entries.make-extrusion.input_schema.holes_from.title": "孔起点",
     "entries.make-extrusion.input_schema.holes_from.description": "仅用于草图驱动模式：从每条路径线的这一端量取螺钉孔距离。后续长度变化时偏移会跟随。",
     "entries.make-extrusion.input_schema.length.title": "长度",
-    "entries.make-extrusion.input_schema.length.description": "仅用于固定长度模式。草图驱动的导轨从路径线获取长度。",
     "entries.make-extrusion.input_schema.mode.title": "模式",
     "entries.make-extrusion.input_schema.mode.description": "固定长度：在点上放置共用构件。草图驱动：在每条选定的直线草图上生成独立导轨；编辑路径即可修改导轨。",
     "entries.make-extrusion.input_schema.placement.title": "放置位置",
@@ -38,6 +35,10 @@
     "entries.make-t-nut.input_schema.thread_modeled.title": "建模螺纹",
     "entries.make-t-nut.input_schema.thread_modeled.description": "开启：在孔中切削螺纹。关闭：只钻底孔并标注螺纹规格。",
     "entries.make-t-nut.input_schema.type.title": "类型",
-    "entries.make-t-nut.input_schema.type.description": "预装型为 MISUMI HNTT5 螺母，长 10 mm，从导轨端部滑入。后装型为 HNTP5 螺母，长 17 mm，从槽口放入，下方带弹簧珠。尺寸选择 M3、M4 或 M5 版本。"
+    "entries.make-t-nut.input_schema.type.description": "预装型为 MISUMI HNTT5 螺母，长 10 mm，从导轨端部滑入。后装型为 HNTP5 螺母，长 17 mm，从槽口放入，下方带弹簧珠。尺寸选择 M3、M4 或 M5 版本。",
+    "entries.make-extrusion.input_schema.screw_holes.title": "螺钉孔",
+    "entries.make-extrusion.input_schema.screw_holes.description": "沿型材钻 M5 螺钉孔。每处切一个 9.5 mm 的过孔和 5.5 mm 的间隙孔。",
+    "entries.make-extrusion.input_schema.hole_positions.title": "孔位",
+    "entries.make-extrusion.input_schema.hole_positions.description": "距离（mm），例如 10、290。从“起点”量起，或在草图驱动模式下从“孔起点测量”所选的那端量起。面名称适用于其后的距离：+X 10、290 -Y 150。"
   }
 }

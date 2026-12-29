@@ -60,6 +60,11 @@
     "entries.center-distance.input_schema.result_pinion_axis.title": "小齿轮轴线高度",
     "entries.center-distance.input_schema.result_pinion_axis.description": "高于齿条位置",
     "entries.center-distance.input_schema.result_notes.title": "备注",
-    "entries.center-distance.input_schema.result_notes.description": "短代码；“运行”显示备注"
+    "entries.center-distance.input_schema.result_notes.description": "短代码；“运行”显示备注",
+    "entries.rack.input_schema.axis.description": "可拾取直边、圆边、圆柱面、平面或草图线；未拾取任何对象时沿用“齿向”。",
+    "entries.center-distance.input_schema.gear_1.title": "齿轮 1",
+    "entries.center-distance.input_schema.gear_1.description": "可选：点击一个由 First Gear Maker 生成的齿轮以填入其数值（内齿轮填入齿轮 2，齿条填入齿条字段）",
+    "entries.center-distance.input_schema.gear_2.title": "齿轮 2",
+    "entries.center-distance.input_schema.gear_2.description": "可选：点击一个由 First Gear Maker 生成的齿轮以填入其数值（配对齿轮）"
   }
 }

@@ -6,6 +6,10 @@
   },
   "strings": {
     "name": "SolidWorks 零件 (sw2sc)",
-    "description": "打开 SolidWorks 零件并保留其特征树：草图、尺寸、约束与特征，并依据零件自身实体进行校验。"
+    "description": "打开 SolidWorks 零件并保留其特征树：草图、尺寸、约束与特征，并依据零件自身实体进行校验。",
+    "entries.open.input_schema.close_rounds.title": "圆角略有差异时保留特征树",
+    "entries.open.input_schema.close_rounds.description": "SolidCraft 完成部分圆角的方式与 SolidWorks 略有不同。勾选后保留特征树，导入报告会说明差异大小。",
+    "entries.open.input_schema.keep_tree.title": "重建失败时保留特征树",
+    "entries.open.input_schema.keep_tree.description": "不生成导入的实体，而是尽可能保留可编辑的特征树。失败的特征会被抑制并在导入报告中列出名称。形状将与原件不一致。"
   }
 }

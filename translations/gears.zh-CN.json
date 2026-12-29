@@ -186,6 +186,18 @@
     "entries.mate.input_schema.root_fillet.title": "齿根圆角",
     "entries.mate.input_schema.root_fillet.description": "齿根处倒圆，强度更高且打印更干净。手册：齿根圆角",
     "entries.manual.input_schema.topic.title": "主题",
-    "entries.manual.input_schema.topic.description": "“运行”在 3D 视图中绘制的页面；关闭手册会移除它，构建齿轮时也会移除。"
+    "entries.manual.input_schema.topic.description": "“运行”在 3D 视图中绘制的页面；关闭手册会移除它，构建齿轮时也会移除。",
+    "entries.create.input_schema.bearing.title": "轴承",
+    "entries.create.input_schema.bearing.description": "压入齿轮的滚珠轴承，按其销售名称指定；只提供在齿根下方留有足够材料的型号。手册：滚珠轴承",
+    "entries.create.input_schema.bearing_count.title": "轴承数",
+    "entries.create.input_schema.bearing_count.description": "一个轴承居中位于齿下，或两个分别从两面装入（此时带轮毂的齿轮长度需等于两轴承加一毫米）。手册：滚珠轴承",
+    "entries.create.input_schema.bearing_fit.title": "轴承配合",
+    "entries.create.input_schema.bearing_fit.description": "轴承座比轴承宽出的量；0.1 mm 为轻压配合（0 至 0.5 mm，且齿根下方保留 1 个模数和 1.2 mm）。手册：滚珠轴承",
+    "entries.mate.input_schema.bearing.title": "轴承",
+    "entries.mate.input_schema.bearing.description": "压入齿轮的滚珠轴承，按其销售名称指定；只提供在齿根下方留有足够材料的型号。手册：滚珠轴承",
+    "entries.mate.input_schema.bearing_count.title": "轴承数",
+    "entries.mate.input_schema.bearing_count.description": "一个轴承居中位于齿下，或两个分别从两面装入（此时带轮毂的齿轮长度需等于两轴承加一毫米）。手册：滚珠轴承",
+    "entries.mate.input_schema.bearing_fit.title": "轴承配合",
+    "entries.mate.input_schema.bearing_fit.description": "轴承座比轴承宽出的量；0.1 mm 为轻压配合（0 至 0.5 mm，且齿根下方保留 1 个模数和 1.2 mm）。手册：滚珠轴承"
   }
 }

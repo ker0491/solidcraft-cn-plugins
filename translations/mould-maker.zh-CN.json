@@ -80,6 +80,8 @@
     "entries.silicone-mould.input_schema.dowel_diameter.title": "定位销",
     "entries.silicone-mould.input_schema.dowel_diameter.description": "每个接合处一个定位孔（比该尺寸大 0.1 mm），确保部件每次都按同一方式对齐。0 表示不用定位销。",
     "entries.silicone-mould.input_schema.part.title": "零件实体",
-    "entries.silicone-mould.input_schema.part.description": "要翻模的零件。留空则使用当前选择：可选中零件，或点击其开口面（浇注和抹平的平面）来指定该面。选中整个零件时，开口面为其底面。"
+    "entries.silicone-mould.input_schema.part.description": "要翻模的零件。留空则使用当前选择：可选中零件，或点击其开口面（浇注和抹平的平面）来指定该面。选中整个零件时，开口面为其底面。",
+    "entries.silicone-mould.input_schema.inner_core.title": "内芯",
+    "entries.silicone-mould.input_schema.inner_core.description": "自动：朝套筒边缘开口的型腔（花瓶、红酒冷却器等）会在浇注底座上生成打印内芯，因此该处的硅胶只作衬层。关闭：由硅胶填满。"
   }
 }

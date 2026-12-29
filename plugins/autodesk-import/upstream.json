@@ -1,7 +1,7 @@
 {
   "id": "autodesk-import",
   "repo": "patrickiel/solidcraft-autodesk-import",
-  "asset_pattern": "inventor-import.zip",
-  "package_dir": "inventor-import",
+  "asset_pattern": "autodesk-import.zip",
+  "package_dir": "autodesk-import",
   "translation": "translations/autodesk-import.zh-CN.json"
 }

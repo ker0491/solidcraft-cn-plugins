@@ -1,7 +1,7 @@
 {
   "id": "gears",
   "repo": "Starkhammar/solidcraft-gearwright",
-  "asset_pattern": "gears-0.4.0.zip",
+  "asset_pattern": "gears-*.zip",
   "package_dir": ".",
   "translation": "translations/gears.zh-CN.json"
 }

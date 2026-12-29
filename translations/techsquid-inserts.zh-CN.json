@@ -26,6 +26,8 @@
     "entries.make-insert.input_schema.size.title": "尺寸",
     "entries.make-insert.input_schema.size.description": "CNC Kitchen 螺母规格：螺纹与螺母长度。直径、长度和螺纹由所选规格一并确定。",
     "entries.make-insert.input_schema.thread_modeled.title": "建模螺纹",
-    "entries.make-insert.input_schema.thread_modeled.description": "切削内螺纹。关闭时保留装饰螺纹，重建更快。统一螺纹和管螺纹必须关闭此项。"
+    "entries.make-insert.input_schema.thread_modeled.description": "切削内螺纹。关闭时保留装饰螺纹，重建更快。统一螺纹和管螺纹必须关闭此项。",
+    "entries.make-insert.input_schema.supplier.title": "供应商",
+    "entries.make-insert.input_schema.supplier.description": "CNC Kitchen 的螺母需要自行加热嵌入。JLC3DP 是 JLCPCB 的 3D 打印服务：打印零件时会安装八种螺母规格，使用其自有尺寸的孔。"
   }
 }
