@@ -7,15 +7,15 @@
       "asset_sha256": "aa794cc6458480d7c664c70a81c5d900c3ddda5b2df7493f70004356f77d0097",
       "manifest_sha256": "2128814f8cdbc5790e517911db6d00425e2447cb5c43b1a3b1eb959d42c335c4",
       "wasm_sha256": "7c78c0f703d6ceccabe17c5500ea21c3f2750866fe7f77d8a06009b7d54f71bb",
-      "checked_at": "2026-12-03T01:26:05+00:00"
+      "checked_at": "2027-01-02T09:48:34+00:00"
     },
     "custom-threads": {
-      "tag": "v0.3.0",
+      "tag": "v0.4.0",
       "asset": "custom-threads.zip",
-      "asset_sha256": "3b10bcb77b1daa78146a1d2d86d46af553fa0a5858b92694d96c44dcbb315614",
-      "manifest_sha256": "502734a53bfd0c97ab8b18243a6573e19066a36ab3dbf59eec4ac5e6e98d4322",
-      "wasm_sha256": "379cefc8dcf5e19529ad5abea05a550385571afe361a62a227344a19a2bae2de",
-      "checked_at": "2026-12-03T01:26:01+00:00"
+      "asset_sha256": "4b34e6fdbb51d08ce79850dd024197139c28e541aa6f0261e9049b5c0b4e72e2",
+      "manifest_sha256": "6e2ac87e6f416f4d6582b4590f3c4c3887d3fb5a875831efeadbb49d93e3957b",
+      "wasm_sha256": "5435afdca6399cf81768c9b2ec40dea758744040700aa5421e3e2948c705a9ec",
+      "checked_at": "2027-01-02T09:48:20+00:00"
     },
     "filament-swatch": {
       "tag": "v0.3.1",
@@ -23,7 +23,7 @@
       "asset_sha256": "f80be643ee00c7d64ab703df1f095957544b3a75f30a02d3eb9430e3b4648dae",
       "manifest_sha256": "21de488905de2f9aaa8aab50070e6a57d895dfcdb8f3061dc4f4cca9756a542b",
       "wasm_sha256": "3c223836bfb08666ff1beec4dcdda07d512b728142f5d87aebb0b71b27f63f31",
-      "checked_at": "2026-12-03T01:26:02+00:00"
+      "checked_at": "2027-01-02T09:48:20+00:00"
     },
     "gear-generator": {
       "tag": "v0.4.1",
@@ -31,7 +31,7 @@
       "asset_sha256": "9d65ebf39606016757b333dfec8ef6637fd41764eacf6df7bcf765d69733cdd3",
       "manifest_sha256": "c0f2cf14beac45e3aa5c3745c3c6a663b9949f4ccff78c234d1d81a9ee5cc888",
       "wasm_sha256": "8e752f04cc706abbb6ef016930f4b44245b5745b352829c4fb9eab0a52917256",
-      "checked_at": "2026-12-29T12:46:25+00:00"
+      "checked_at": "2027-01-02T09:48:21+00:00"
     },
     "gen-design-engine": {
       "tag": "v0.26.1",
@@ -39,7 +39,7 @@
       "asset_sha256": "c4e41ab7d839f3f9c294ba4ce6b0ff8f57d4b74fca7c2a2ac18c2ad6f5ef7c93",
       "manifest_sha256": "a101058a3433405a97a995bf6385451f52ad26301b6af3b92bc4fe208abd4296",
       "wasm_sha256": "6ab32f3aa4ee9aa4f65aaa9b63947d60020d75ca34bb35f895ca7bb87a76081b",
-      "checked_at": "2026-12-29T12:46:45+00:00"
+      "checked_at": "2027-01-02T09:48:23+00:00"
     },
     "gridfinity": {
       "tag": "v1.8.0",
@@ -47,7 +47,7 @@
       "asset_sha256": "a1763decba041f2980d5e8b123b36b13955957e00613fc1dad9a6e834911b595",
       "manifest_sha256": "224b3fcd086c86e20febff21c76588338d3ed70d947e1b6bb52d3bc408967011",
       "wasm_sha256": "84a1a57f56acab0f0cbee86a1b28d4bb65b469b9d486d67b720432cc56889267",
-      "checked_at": "2026-12-29T12:46:51+00:00"
+      "checked_at": "2027-01-02T09:48:24+00:00"
     },
     "iso-sheet": {
       "tag": "v1.1.0",
@@ -55,7 +55,7 @@
       "asset_sha256": "218bee916ec405df7ba491c88dbd90c86eb48beae630fd9a110a315f71ffe2fa",
       "manifest_sha256": "0019c9ccd20d8fe3bb8b53997b808b0fc62270981634b7070739ed98a430c60c",
       "wasm_sha256": "778290e60d73633860bbd2a185e77a43932831602d4965f1da772a2ee52f2514",
-      "checked_at": "2026-12-03T01:26:03+00:00"
+      "checked_at": "2027-01-02T09:48:25+00:00"
     },
     "makeorbit": {
       "tag": "v0.2.0",
@@ -63,7 +63,7 @@
       "asset_sha256": "060d0928a783871d90b75bb2ce5f88140eaea5b98a0d5e44a0a37eee3bbb37e1",
       "manifest_sha256": "40666b175bf0e921b5f3e3084958cbea5e16504bf8242ead52388b315330019a",
       "wasm_sha256": "832ea09b301af7d53b07fb05e980084a12090c60fc4d96d8f7347d9a1a9c52f6",
-      "checked_at": "2026-12-03T01:26:03+00:00"
+      "checked_at": "2027-01-02T09:48:26+00:00"
     },
     "makeorbit-cnc-studio": {
       "tag": "v0.2.0",
@@ -71,7 +71,7 @@
       "asset_sha256": "2c8159efefa0ea66fa083864adea1e9fb19598e24776e3dfa0be27f879aa4680",
       "manifest_sha256": "e7cc255aee1be3dd7f43ab8764f6924d2113218a98530c3b8d05aaa1ea09720a",
       "wasm_sha256": "832ea09b301af7d53b07fb05e980084a12090c60fc4d96d8f7347d9a1a9c52f6",
-      "checked_at": "2026-12-03T01:26:04+00:00"
+      "checked_at": "2027-01-02T09:48:26+00:00"
     },
     "mesh-solidify": {
       "tag": "v0.2.0",
@@ -79,7 +79,7 @@
       "asset_sha256": "a0689f613309f2c9e0c639cc176d7882b0be93da56137cef3c1b46d501088e72",
       "manifest_sha256": "a314ab44e3bf296c3889291e2e6691f2032e117efaf88913864b42bf8e2270c2",
       "wasm_sha256": "3b541b6755aed5a01050b71616862d733a2b3b21cba9dea0c8b186acbf39ce6c",
-      "checked_at": "2026-12-03T01:26:04+00:00"
+      "checked_at": "2027-01-02T09:48:27+00:00"
     },
     "mould-maker": {
       "tag": "v0.7.0",
@@ -87,7 +87,7 @@
       "asset_sha256": "1554a74879db9850ed56ed3dccd8c201397b589b1edee4e7fafa831a32291ea3",
       "manifest_sha256": "73ec8bd4a105e6e5a52b1de407d3e6f46e0808d94bb40f0dc545483ca998965e",
       "wasm_sha256": "a2cc604eb6e6ada79912aab4c9240ed692eec713473842b55cac3de7d3d5ab2d",
-      "checked_at": "2026-12-29T12:46:59+00:00"
+      "checked_at": "2027-01-02T09:48:28+00:00"
     },
     "solidcraft-3d-printing-holes": {
       "tag": "v0.3.0",
@@ -95,7 +95,7 @@
       "asset_sha256": "856c843f9f7e16e999682cae45989222f04e97b834865381aa20646ff5a50b4e",
       "manifest_sha256": "a196ee2f35c437c712d117bb870b78d4169ae91dfbd950f3f37e93a909395b1f",
       "wasm_sha256": "9db8275d12a493454842788a5ffbe271c8ea83e77ab1f04731c0afff52cb35a0",
-      "checked_at": "2026-12-03T01:26:05+00:00"
+      "checked_at": "2027-01-02T09:48:33+00:00"
     },
     "solidcraft-aprilcube": {
       "tag": "v0.4.0",
@@ -103,7 +103,7 @@
       "asset_sha256": "cec431349cf5db0dfe178655e731acb53746b778bb6ff0d409804709a5a2c847",
       "manifest_sha256": "034e85a10b1486dd0b4e537a60a7abed4376b15a43c09c9ae5a69cb1e80f637b",
       "wasm_sha256": "41b43e644f0f9a0179ca7999b69c3d4f44726bcc30d782af3e1f50a7ddfa3228",
-      "checked_at": "2026-12-03T01:26:05+00:00"
+      "checked_at": "2027-01-02T09:48:33+00:00"
     },
     "solidcraft-honeycomb": {
       "tag": "v0.2.1",
@@ -111,7 +111,7 @@
       "asset_sha256": "d00c56f2dd305f9146650b4fcf20bd1d8b53ac2fb8e3e9a4349f0f59f50dc05f",
       "manifest_sha256": "43302cd861d108a474790e6f89570892d47e1dd3031a81ce678286d11300d95f",
       "wasm_sha256": "2d10128361fc6d5ea2c1fc426347fbb4ca1f99d4f605a93483a5901e76197651",
-      "checked_at": "2026-12-29T12:47:41+00:00"
+      "checked_at": "2027-01-02T09:48:35+00:00"
     },
     "solidcraft-laserjoints": {
       "tag": "Plugin",
@@ -119,7 +119,7 @@
       "asset_sha256": "c60c98cdb7c22bcc050bee2a4f8151bcb8e6fd24958e7975c8d5cea46a4df810",
       "manifest_sha256": "6882b75b2ddaa934534e5232f26b24350c02c798b335143220e15f751dcf49de",
       "wasm_sha256": "bb2597fb9acb7f41255870389d02bcf5c325b4eb5d3ab72406fadb2a59190d24",
-      "checked_at": "2026-12-03T01:26:06+00:00"
+      "checked_at": "2027-01-02T09:48:35+00:00"
     },
     "solidinserts": {
       "tag": "v1.4.0",
@@ -127,7 +127,7 @@
       "asset_sha256": "d782812047fd4774b92071b77ee625ef5f50087e03f7977c82b87898661c7950",
       "manifest_sha256": "ba428d98ee1446b228b7c2a21c4e5612015e02ba75fc863c7c89d73d63196256",
       "wasm_sha256": "7cfb976c76ab660789300c39428628b9e52663de55657bbbe7a8ebd1171e210c",
-      "checked_at": "2026-12-29T12:48:04+00:00"
+      "checked_at": "2027-01-02T09:48:37+00:00"
     },
     "sw2sc": {
       "tag": "v0.19.3",
@@ -135,7 +135,7 @@
       "asset_sha256": "e0ad87096ca6d594687ae6e2a972d7fb040fc7dbc195946b31a93fe299fcc1d5",
       "manifest_sha256": "c5e5e7ce05593f1fb80e9d8a4fbd3c1163f54d76333d4ebad42985b1b035bcc4",
       "wasm_sha256": "55986f0c49c9cfe11971a60267c322b3f166b500f99bdda9600b01d72d65ceeb",
-      "checked_at": "2026-12-29T12:48:20+00:00"
+      "checked_at": "2027-01-02T09:48:38+00:00"
     },
     "techsquid-bearings": {
       "tag": "v0.5.0",
@@ -143,7 +143,7 @@
       "asset_sha256": "2ee32e6991c736f4ea90ac1c24828e3ff43ec60f779ab4c6c08560f80b4f9afe",
       "manifest_sha256": "9a35c1623fdced56ac37301ed7e56fa3e82bccf086ca485cbc5a4a05944fc763",
       "wasm_sha256": "f34fdfa2d004930422d9e4699d3afbb38daa3d2574672a087ccab802af853227",
-      "checked_at": "2026-12-29T12:48:26+00:00"
+      "checked_at": "2027-01-02T09:48:39+00:00"
     },
     "techsquid-extrusions": {
       "tag": "v0.5.0",
@@ -151,7 +151,7 @@
       "asset_sha256": "524ee96b4d2e29ed85b0b4b6931d546858bb814f8e100371df9ebb4c6b37feb9",
       "manifest_sha256": "e5b5f3f0edd40c360fb46f449a5ab820a1f691dd4eac1bb57ceeecffea9981cd",
       "wasm_sha256": "2afd385dd791dda8ceac954230a3f95dd07f8e265939bdf20f38d8004de06afe",
-      "checked_at": "2026-12-29T12:48:47+00:00"
+      "checked_at": "2027-01-02T09:48:40+00:00"
     },
     "techsquid-inserts": {
       "tag": "v0.5.0",
@@ -159,7 +159,7 @@
       "asset_sha256": "c9708e9d91db1c9d7a0377aa00544bad5a824ebc44ae167e4c9476e0961bd9f6",
       "manifest_sha256": "da975ce7027726c1e9e417d7b56438981c44c76ac82052d2314cb5ecc53d3565",
       "wasm_sha256": "d1cf51b79792b2ef0957ccceae46eb20220428a0d9ec808ba2418eb64675b79e",
-      "checked_at": "2026-12-29T12:48:54+00:00"
+      "checked_at": "2027-01-02T09:48:41+00:00"
     },
     "techsquid-nuts": {
       "tag": "v0.5.0",
@@ -167,7 +167,7 @@
       "asset_sha256": "3f1fb4d968558130123e39c7e473292b96cfe28dd06505602824110e17239d18",
       "manifest_sha256": "638021e8b5c268e620357e522e161a1e72056e277a4df9f3b300e5bacc298184",
       "wasm_sha256": "2bf1e69992ff23bba4e53be5253e6f86e40f3ead465374b05de5f9a20fccb22e",
-      "checked_at": "2026-12-29T12:49:00+00:00"
+      "checked_at": "2027-01-02T09:48:41+00:00"
     },
     "techsquid-screws": {
       "tag": "v0.5.0",
@@ -175,7 +175,7 @@
       "asset_sha256": "676ec429259ac25bea40c9bb22437202975597aeb54b9425103303bd0649f5ff",
       "manifest_sha256": "4747aba4637575924aa3a108231ce50e15c66edb5b00c4379004b7d159ca87d6",
       "wasm_sha256": "a4c9b0ae534576e1265a1571ba7b68d633946fda04feab953532d0da773bf0a1",
-      "checked_at": "2026-12-29T12:49:05+00:00"
+      "checked_at": "2027-01-02T09:48:42+00:00"
     },
     "techsquid-v-wheels": {
       "tag": "v0.5.0",
@@ -183,15 +183,15 @@
       "asset_sha256": "7528d22f9517d9c79e79bef081705be854bc8ef70c101d2123b7d095b774dbc1",
       "manifest_sha256": "9b3e304015f345bfe3ff17b0c18ad5bd2ace5a59ef0a312a2c79e911488edf28",
       "wasm_sha256": "d78a3238d9bc6e8974179098f72bfc3823ec987e107d776d38ecb253dc000d15",
-      "checked_at": "2026-12-29T12:49:11+00:00"
+      "checked_at": "2027-01-02T09:48:42+00:00"
     },
     "wood-joinery": {
-      "tag": "v0.18.1",
+      "tag": "v0.27.2",
       "asset": "wood-joinery-en.zip",
-      "asset_sha256": "2041f028e50d67525f29af683c28d7d4e2d04c4febe44ab0ec24086da71cfa36",
-      "manifest_sha256": "578348020219a862d0146b59fd407fea485a179d5130b857c53e516e43d5e0ec",
-      "wasm_sha256": "daed3aef0e97fd8b422d0761d6e6906f8948c25a9acfcd108eee5083fea15c7d",
-      "checked_at": "2026-12-03T01:26:09+00:00"
+      "asset_sha256": "0fdfac3a762ff21f95d06cfb0b289e2cf8d7021eefcdc5f5aaa2cff7dd9eeec0",
+      "manifest_sha256": "a60c7a8bcd5e90a43577ea9bce4d9b4cfa9d96853e9f42b6cbb401cf87f77bd7",
+      "wasm_sha256": "0cb1de9e0eab36acfecd4c04ce6b0017170cc56cc1c78475b9ec048abf637426",
+      "checked_at": "2027-01-02T09:48:45+00:00"
     },
     "woodwork": {
       "tag": "v0.9.0",
@@ -199,7 +199,7 @@
       "asset_sha256": "608b981f3054b221f3859a714b92dd81096dce6fe4c72d24f4405b4da7e9cd5b",
       "manifest_sha256": "ccd81559173ac3eec3c3f44c4cf5010c0a8a454e0c198d3615e06d4ef50bb5db",
       "wasm_sha256": "535e7fe9125314409883453795a0b151d9d891b938ee65e3716f6f2cefeafb48",
-      "checked_at": "2026-12-29T12:49:23+00:00"
+      "checked_at": "2027-01-02T09:48:46+00:00"
     },
     "timber": {
       "tag": "0.1.1",
@@ -207,7 +207,7 @@
       "asset_sha256": "f13d9dc4a7c2db6973b05762e5bce9fc9517624201067ef0c8e117c82ec8e8de",
       "manifest_sha256": "9a242cba8743c52015392dc36f4b8c487e0f61ba5cf06bc39fc270832f22c09b",
       "wasm_sha256": "af9121f05862b9a3cbd7232adbbfaccacda7c9b5f126215bb9a3006d1ae9ac27",
-      "checked_at": "2026-12-03T01:26:09+00:00"
+      "checked_at": "2027-01-02T09:48:43+00:00"
     },
     "jis-hex-bolt": {
       "tag": "v0.3.0",
@@ -215,7 +215,7 @@
       "asset_sha256": "f76d5d7210460bd71cb710b84857fe5a5691ffb67f33d3e3092475c4361e10bc",
       "manifest_sha256": "5d747a847223357a6804993a96d8b79f5ac3712a2dc982c88cf3552241aa8e5b",
       "wasm_sha256": "f3916250ec4a7e7761c38489f68f0e9c8cab3294e7f59cc919f7c0681c191e43",
-      "checked_at": "2026-12-03T01:26:03+00:00"
+      "checked_at": "2027-01-02T09:48:25+00:00"
     },
     "solidcraft-gridfinity": {
       "tag": "v0.1.0",
@@ -223,7 +223,7 @@
       "asset_sha256": "33a58a0210cc4e216d7b060429f44cb5a5deb7757a0f56a5a37e0eecb09730ea",
       "manifest_sha256": "b608b615166d4d701dfc4db3bd2deaef563fa4aab8f5cf8e725d3cfa29672b67",
       "wasm_sha256": "ae2ba45f3daa3bcb8067cc0a3a54583045ed99e2b3ddfc8d3143f879c4bd38b6",
-      "checked_at": "2026-12-03T01:26:06+00:00"
+      "checked_at": "2027-01-02T09:48:34+00:00"
     },
     "opengrid": {
       "tag": "v0.4.0",
@@ -231,7 +231,7 @@
       "asset_sha256": "bdf399fb325032029e87a0386d839c98b4a96a64958d21def2b0e1cf307efa4c",
       "manifest_sha256": "e74da3d25e0f82fc74682ff20663f83216921954b7cd6fd156d61d63173bd1ae",
       "wasm_sha256": "8502aad9277d7faacc5d4770799e3b2e5da3c529f2f7d2034cdaf7c83ce26c86",
-      "checked_at": "2026-12-29T12:47:21+00:00"
+      "checked_at": "2027-01-02T09:48:29+00:00"
     },
     "aluminum-extrusions": {
       "tag": "build-4570d36209bf9872ebbdd34ba9bd2dc635d164ab",
@@ -239,15 +239,15 @@
       "asset_sha256": "19e23c75261b483eaafcacec8ada5fbf70851727f5c555c609daf07872867311",
       "manifest_sha256": "ac26c2522fa26fdc3d2c994939d83353a43e14c4505c90695d139888efe3b6f6",
       "wasm_sha256": "3cf826dc7a81bf2498f6430ba2a12427f92dafd4c7c35654c217e8f6b9bf885c",
-      "checked_at": "2026-12-03T02:06:10+00:00"
+      "checked_at": "2027-01-02T09:48:15+00:00"
     },
     "autodesk-import": {
-      "tag": "v0.6.0",
+      "tag": "v0.6.1",
       "asset": "autodesk-import.zip",
-      "asset_sha256": "f4142aea8c1c2f0e1f697743c2db039dc2397d59ab799fcbc3913b656c87c88c",
-      "manifest_sha256": "99d1cbd377e2f94232d5a0294e121af1099fb7e94c2adfe2c4b3f5960c058f13",
-      "wasm_sha256": "9543699b11a0e7a57ee787a5f1fc1b3c01e8e79d9f993c6df7f5d83cfe773003",
-      "checked_at": "2026-12-29T12:46:12+00:00"
+      "asset_sha256": "4eedaa1ba6cb5bd060c2538f5cfdd2b2e0e0574b6fccae3e80978765c69af230",
+      "manifest_sha256": "e0d2113964f2e0887945d704c28d194ecfa9a06b94f9e6be535460d4f582a793",
+      "wasm_sha256": "1edbe9db1ff74dcfc77df9b58f0b51f81a652be3456dba374d053a574198c14b",
+      "checked_at": "2027-01-02T09:48:16+00:00"
     },
     "belt-builder": {
       "tag": "v0.4.0",
@@ -255,7 +255,7 @@
       "asset_sha256": "cd8d9343a350558c6d30026f460ccc5eababd0e94d967496886208a5527f3e98",
       "manifest_sha256": "d495f0fedf3fb748f63a6eb576f29c923213118a8e678ca85e649042e14d9da1",
       "wasm_sha256": "1c8e659daec56ecbf4ad68fcba43909158c40e7b93095793e53e8873b0ff4ac4",
-      "checked_at": "2026-12-03T02:06:33+00:00"
+      "checked_at": "2027-01-02T09:48:16+00:00"
     },
     "breakaway-supports": {
       "tag": "build-4570d36209bf9872ebbdd34ba9bd2dc635d164ab",
@@ -263,7 +263,7 @@
       "asset_sha256": "5d47f3581489e8e96539021e1b7f9b913087a37157e7f9687d27d95e9cc50107",
       "manifest_sha256": "577c91549b3f476a81022a596b7e0e85b776a7d7bc8dc21c33d59d5cc1b8cf93",
       "wasm_sha256": "b8fce170e4682ea9d78f91a31a0b44388242607a1b20100a882b937e2fc4f104",
-      "checked_at": "2026-12-03T02:06:44+00:00"
+      "checked_at": "2027-01-02T09:48:17+00:00"
     },
     "button-generator": {
       "tag": "v0.1.3",
@@ -271,7 +271,7 @@
       "asset_sha256": "a6a0af422658a7e22ec33aa7269a3d488d7abc2931cdc1c1d7ad7b0e5f150a91",
       "manifest_sha256": "76b6805dd18dcefe249e523ee328e4b6a9219ed847f1a457279702d4800885a7",
       "wasm_sha256": "3c3d4b3382ac449479a1115594be641f8d66caaf405dfd84ee8a89c315fd9191",
-      "checked_at": "2026-12-29T12:46:16+00:00"
+      "checked_at": "2027-01-02T09:48:17+00:00"
     },
     "cabinet-studio": {
       "tag": "v0.12.0",
@@ -279,7 +279,7 @@
       "asset_sha256": "e96ba47c1610fe4ab7d114d2a94e4135f0c256b0753041dd4a7e8af914989646",
       "manifest_sha256": "2fd38951f6076f5a35a21e06536b78be284d0ae87998c31c313be92325722008",
       "wasm_sha256": "76b6a0a3c2292d6810b7d8b16b3a022b7c20b9ab7b48dc4f274ff97e2c13c78d",
-      "checked_at": "2026-12-03T02:06:54+00:00"
+      "checked_at": "2027-01-02T09:48:18+00:00"
     },
     "code-maker": {
       "tag": "v0.7.2",
@@ -287,7 +287,7 @@
       "asset_sha256": "d11e7a4a12d7f3a972b87890cdd8e8b950a246c420541f7f7760b36fd13e14d2",
       "manifest_sha256": "9bee98e7bfdce4bb121b16532a04f581f7a7219b38359dcedd9a0e900501936c",
       "wasm_sha256": "354f9278e8e065688393dcf8e823fe1775795aa8df4d204cc20978f934fa66ed",
-      "checked_at": "2026-12-03T02:06:56+00:00"
+      "checked_at": "2027-01-02T09:48:18+00:00"
     },
     "codemode": {
       "tag": "v0.1.0",
@@ -295,7 +295,7 @@
       "asset_sha256": "62b7aa23b5ed7285674e675b0ab8fd79189585815352cd04a992cc585501226e",
       "manifest_sha256": "63fe75bb6913276d688122634a503053d81db85047c33776653b8bcda526b557",
       "wasm_sha256": "bb4b70d41399495aa273a0b9662b0d41c706bd747f238b0b0bccce662c170f6e",
-      "checked_at": "2026-12-03T02:07:04+00:00"
+      "checked_at": "2027-01-02T09:48:19+00:00"
     },
     "configuration-batch-exporter": {
       "tag": "v0.2.4",
@@ -303,7 +303,7 @@
       "asset_sha256": "f92d975ea31d3e6fd3b1aaaf2197f0c7740f83579f2b7557f60c1af00893447b",
       "manifest_sha256": "acedb8872f10ce8d5092c34af047371b9f86d59c59728ea5119a4e0f9810b37d",
       "wasm_sha256": "111fe5bcbd5e5b305c118c0440c7a17ff2953ebf467eea70c78ffb0063a0733a",
-      "checked_at": "2026-12-03T02:07:09+00:00"
+      "checked_at": "2027-01-02T09:48:19+00:00"
     },
     "first-gear-maker": {
       "tag": "v0.3.1",
@@ -311,7 +311,7 @@
       "asset_sha256": "0d30dd84521a5baa202e507686326e11a271735a1410be9156ce3886221c8385",
       "manifest_sha256": "786eb1b8266cc085e2478084e617a658829eef92c02d4c9416a57b94e23cdbc6",
       "wasm_sha256": "893d19c6c72b19aebaa798894eba5f0acc8a6001398a77637807cd09df2491b8",
-      "checked_at": "2026-12-29T12:46:21+00:00"
+      "checked_at": "2027-01-02T09:48:21+00:00"
     },
     "gear-kit": {
       "tag": "v1.0.0",
@@ -319,7 +319,7 @@
       "asset_sha256": "c9f34f81fc9a3f81d0a1c662ba26afb04b56fb74e7a01c0986e7280351b5f5df",
       "manifest_sha256": "203b825bfb10dcdab2729072fd3fe4a27e58190fc8bc1439cc63080cd500dd6a",
       "wasm_sha256": "8f10952bbd1b09b6346ab2ca840a6322d17ebc39d475e8984691524b186816c6",
-      "checked_at": "2026-12-03T02:07:20+00:00"
+      "checked_at": "2027-01-02T09:48:22+00:00"
     },
     "gearlab-configurator": {
       "tag": "v1.3.0",
@@ -327,7 +327,7 @@
       "asset_sha256": "5ea642e9faea44e7841957245771f1f877d0ba33a651ca2afacdb29249d49c69",
       "manifest_sha256": "a9c323dcabc56ffb22302936dab3cc741bc7149a6dd45f285c557ab332bf4f46",
       "wasm_sha256": "8cf43a82be5b1189685329e51a6953bef15f2bb915886161ada6558d896379cd",
-      "checked_at": "2026-12-29T12:46:35+00:00"
+      "checked_at": "2027-01-02T09:48:22+00:00"
     },
     "gears": {
       "tag": "v0.5.1",
@@ -335,7 +335,7 @@
       "asset_sha256": "979fb86ac099dcc5048f372c8b134073325bc0a4a1570747e4e4d233cc239404",
       "manifest_sha256": "522b097e8aa82b46e71efe335e358e6c2d4301327c9f820c3cee9f9e32a9778b",
       "wasm_sha256": "b3c6cf92437dee516133c2fd654a475b09370fb34352a10ea302ecf604101544",
-      "checked_at": "2026-12-29T12:46:40+00:00"
+      "checked_at": "2027-01-02T09:48:23+00:00"
     },
     "heatset-insert": {
       "tag": "build-4570d36209bf9872ebbdd34ba9bd2dc635d164ab",
@@ -343,7 +343,7 @@
       "asset_sha256": "83c2eb254976a34a91a08b04c79658dbd6fbb0a8cfcd78f3a42f5a56595683ab",
       "manifest_sha256": "e7027d1f41e13896a6551c5f9ff5a22375c3ed2934b555a4b2f8492a8dbed720",
       "wasm_sha256": "a4821df6a07c969cf2d103ba13eaecdb56db97f234ef2ac49bcd14e452fbf895",
-      "checked_at": "2026-12-03T02:07:52+00:00"
+      "checked_at": "2027-01-02T09:48:24+00:00"
     },
     "linear-rails": {
       "tag": "build-4570d36209bf9872ebbdd34ba9bd2dc635d164ab",
@@ -351,7 +351,7 @@
       "asset_sha256": "ccc358824a732b8dd05d9bde645e2c8f312687e28bf7217745f68ec181ccebfb",
       "manifest_sha256": "ba157178694ae449ef240a651bada2586d809455f94c9285b52459d6a1be774f",
       "wasm_sha256": "2dcd75412f3f6ff161c2cb121c587b50a6670312b173599c946a4681fc268a70",
-      "checked_at": "2026-12-03T02:07:59+00:00"
+      "checked_at": "2027-01-02T09:48:26+00:00"
     },
     "mesh-to-panels": {
       "tag": "v1.0.0",
@@ -359,7 +359,7 @@
       "asset_sha256": "239c6abe93076567042ed80306a3c27c7934f6a7884b13dc57b9f3cc3e90f454",
       "manifest_sha256": "51b1aa550ca454e9454ac341b1efef2919089cf146f0ba452384b3e7cf82e6a3",
       "wasm_sha256": "e795604a50c39569727c9c904afddaa782e9643d2a368a914e76bc13c68c104c",
-      "checked_at": "2026-12-03T02:08:06+00:00"
+      "checked_at": "2027-01-02T09:48:27+00:00"
     },
     "milestone": {
       "tag": "v0.7.0",
@@ -367,7 +367,7 @@
       "asset_sha256": "28d2e29824c0945f40c6db47b44eac7194ab9e4a384f49b0cffb6c02d97759bd",
       "manifest_sha256": "72e9f6a24368a4faaf33cc015168d5df41f69c2ea3df070f073d0c8ecc7e38cb",
       "wasm_sha256": "d47bb9ef327157bbafabb0c9480b5ff127441b35d3bc2afa11eee128b35a2e13",
-      "checked_at": "2026-12-03T02:08:13+00:00"
+      "checked_at": "2027-01-02T09:48:28+00:00"
     },
     "obj-cage-importer": {
       "tag": "v0.3.1",
@@ -375,7 +375,7 @@
       "asset_sha256": "7f24133a1607fb72ca2a74567b3a04d3cbe9eea920122ffc3e618fdc6da5e021",
       "manifest_sha256": "2d5f4d74a0df8c573a94a5133b248fe8dba0b054150db6a70c4ab621b8240dc4",
       "wasm_sha256": "deb42699ad1131c45c28e2ae7d5c6d2eb571b7de91d545625cfa9cdb6af0a5f4",
-      "checked_at": "2026-12-29T12:47:06+00:00"
+      "checked_at": "2027-01-02T09:48:29+00:00"
     },
     "oprp": {
       "tag": "v0.6.8",
@@ -383,7 +383,7 @@
       "asset_sha256": "af0ca62d748e806f69e1e847bf3b8c313c74b053361314b24a7acc03c1b6c41b",
       "manifest_sha256": "af784172034d8f6abc3095b47ec3b01e3fa81d6ebf08f83a84ed8bbae1760508",
       "wasm_sha256": "8a3135c9c6466c80a45a528e53f9211ea91ec2b703da249c6bbdbbab7a15b752",
-      "checked_at": "2026-12-29T12:47:28+00:00"
+      "checked_at": "2027-01-02T09:48:30+00:00"
     },
     "planetary-gear": {
       "tag": "planetary-gear-0.1.2",
@@ -391,15 +391,15 @@
       "asset_sha256": "8c751fd47b7ca27804b2ffa9fd969882e359fc59e32f757905a9d1a03950b10e",
       "manifest_sha256": "abaa6d7cdc9853c7445c89d4a778958014c22f41e42f49f3d9f8fafdaa9ce0a8",
       "wasm_sha256": "8684ba909f3784d1054fc835d624f178e3bdb62572a720e3d9014b25af0361e7",
-      "checked_at": "2026-12-03T02:08:27+00:00"
+      "checked_at": "2027-01-02T09:48:30+00:00"
     },
     "revmesh": {
-      "tag": "v0.15.0",
-      "asset": "revmesh-0.15.0-de.zip",
-      "asset_sha256": "22bf4bbd9bfd96f0734fb6ca68a2b0ec6455150aa87a2249fa468b4511def116",
-      "manifest_sha256": "95eefdef7c87aa52acd562e1e8b3b7c24712843e576920d75b474af3fcb44249",
-      "wasm_sha256": "9f283b3a80976810e639fd6ddea2d0e29a65a710dee2079a315b14d91980c343",
-      "checked_at": "2026-12-29T12:47:32+00:00"
+      "tag": "v0.19.1",
+      "asset": "revmesh-0.19.1-de.zip",
+      "asset_sha256": "074cc1c9de6b83fc5be8007a589e765d71f6a3ba727b2e328ca17e8a444599cc",
+      "manifest_sha256": "f275ac2bccb4ec054d7a3cf1212d00e2d0e139a3116a69d7c1953842982fa3b5",
+      "wasm_sha256": "32f2b2bad72aaa545dd3075171f3630d260b7651203cf8253650bb068b4e2322",
+      "checked_at": "2027-01-02T09:48:31+00:00"
     },
     "self-forming-threads": {
       "tag": "v0.8.2",
@@ -407,7 +407,7 @@
       "asset_sha256": "967c9d953147325750f7e884a9f06366cb58610d2c6175f8bde80fef4290be2e",
       "manifest_sha256": "9d879ad8ecce99da2d16c28b62161b1c5fe5426a0cceed4c2e97a512071a4562",
       "wasm_sha256": "ddbb8cf21ec0d60d6d404ecf5bb5c671614be5707131fe937180d0189e62bedc",
-      "checked_at": "2026-12-03T02:08:45+00:00"
+      "checked_at": "2027-01-02T09:48:31+00:00"
     },
     "shaper-origin-svg": {
       "tag": "v0.2.1",
@@ -415,7 +415,7 @@
       "asset_sha256": "0d52ecd6a3f484f8f304dd4502e26b272f8817afd9a2a474c8beb63433dca078",
       "manifest_sha256": "e8f468ca8bb54550bf9b50235a048f7deebdb125057ae699e1abc0013f0f7368",
       "wasm_sha256": "4d7c2a6bdcbb089a3e6b3dbbfc9353116839bf85ae263d4e4aadb75c81d870bf",
-      "checked_at": "2026-12-03T02:08:52+00:00"
+      "checked_at": "2027-01-02T09:48:32+00:00"
     },
     "skadis-enabler": {
       "tag": "v1.5.2",
@@ -423,7 +423,7 @@
       "asset_sha256": "340eb107517864f320c6bcea93028ece31172b9ccc85a4d8b5d1ec13f8d53e8d",
       "manifest_sha256": "8064e1ed5a3f2b4e967aa65d7fb439a33b25baba0587ab06a52018316bbe03fd",
       "wasm_sha256": "191067c5ecdee4bf1d8039eb03787a0d3aed9c422b2284d6249baee74be8a9d9",
-      "checked_at": "2026-12-03T02:08:56+00:00"
+      "checked_at": "2027-01-02T09:48:32+00:00"
     },
     "solidcraft-ipt-native": {
       "tag": "v0.2.0",
@@ -431,7 +431,7 @@
       "asset_sha256": "a6b5365d9f43079aafdfb59aa9dae47ee816daa174380ff26c9667e326b1bd17",
       "manifest_sha256": "c13679fb54d40d46224c375ced114ce55a3df9aa46944a297a46a07fd8368142",
       "wasm_sha256": "39bd8696441f760fc3e5d913f0f791a8795a447a77c376e4783c5b7b1a701e15",
-      "checked_at": "2026-12-29T12:47:47+00:00"
+      "checked_at": "2027-01-02T09:48:35+00:00"
     },
     "solidcraft-parasolid": {
       "tag": "v0.3.2",
@@ -439,15 +439,15 @@
       "asset_sha256": "87ce7c8cfd1d7b849e4d5522120b8940fcc3e189b5870f32ebb02592e9cfab2e",
       "manifest_sha256": "a9cf47df2974ac5474093915a93a8d8f4dae930b05f146f016d46c757bf612f5",
       "wasm_sha256": "0efc5d6aeaf2afc8b3e961b0227b6415344f69c5c003d059bf90ac584979add1",
-      "checked_at": "2026-12-29T12:47:58+00:00"
+      "checked_at": "2027-01-02T09:48:36+00:00"
     },
     "solidcraft-parasolid-export": {
-      "tag": "v0.3.1",
+      "tag": "v0.3.2",
       "asset": "solidcraft-parasolid-export-0.1.0.zip",
-      "asset_sha256": "44b6ad67985a43d2cb61bd658658bb37b4648e617ddcf77b26da83e7fbe70fba",
+      "asset_sha256": "38598780177f1dad18ee430ba24d2e6c21a73fe3cc56f61bb7190d32cd80f1a9",
       "manifest_sha256": "1600644acee9025e8007a144503352eb1785ada978693034ffc63ceadec11db8",
-      "wasm_sha256": "23e50e91869e8483bc1665e32fe84043335ffa4cce8dc290c5829771861e9095",
-      "checked_at": "2026-12-03T02:09:26+00:00"
+      "wasm_sha256": "c125df1070a892d77c123c357ad8d64934c0efe996b90d6a8b42438eaefa798c",
+      "checked_at": "2027-01-02T09:48:36+00:00"
     },
     "solidcraft-sprockets": {
       "tag": "v0.2.0",
@@ -455,7 +455,7 @@
       "asset_sha256": "aba6c5806a10c1439cbbb20f8920548cd76d8b04c962fa79d995a98c419e1be0",
       "manifest_sha256": "2658281935acac0a9da612c9daaff9d47c3b0c03f82cd7b617bbef9515509da9",
       "wasm_sha256": "caf539d7e4f1d2376a7f376d0923a33e1086abe1ab20a8142173622d4c5d91fb",
-      "checked_at": "2026-12-03T02:09:29+00:00"
+      "checked_at": "2027-01-02T09:48:37+00:00"
     },
     "teardrop-holes": {
       "tag": "v1.1.0",
@@ -463,7 +463,7 @@
       "asset_sha256": "b35fd79cf733f3f0c1a3645f209885a07044fa987d47693b48457960da278fb8",
       "manifest_sha256": "e04ef84e6b7b2349a847ba2eddbb435bb417b34950c7990124f06c1aa1786a84",
       "wasm_sha256": "570481a758df4cec939f268f07bb9ccd6cbe67004632569e1769f738f65b64a2",
-      "checked_at": "2026-12-03T02:09:42+00:00"
+      "checked_at": "2027-01-02T09:48:39+00:00"
     },
     "topopt": {
       "tag": "v0.13.0",
@@ -471,7 +471,7 @@
       "asset_sha256": "baff1ea07bdb55a5c1222a439bf065d39da8aceb233a147bdb2510ac360eb5b4",
       "manifest_sha256": "054172b74eb1647b3d5c35508c8d86315b47d9b8a9ace90ac27ee8f116b135c7",
       "wasm_sha256": "4003398a599c3e4ee15989a8ad59b3078d7eb9f947884b08eb9d152402529d50",
-      "checked_at": "2026-12-29T12:49:17+00:00"
+      "checked_at": "2027-01-02T09:48:43+00:00"
     },
     "tubecraft": {
       "tag": "v0.4.1",
@@ -479,7 +479,7 @@
       "asset_sha256": "297f83cb2ba2a5ba766961deff927aa9b9a7cf9e19db7037635d8f41ca29a90b",
       "manifest_sha256": "28a85d17395535ff8d12d064235cd373d07354e266abb69e02c2b3c6a7726884",
       "wasm_sha256": "fb6635fc7a4cbad01b3bb1e024e8c4004bc4f189dbf7c11e374cd83880630cd0",
-      "checked_at": "2026-12-03T02:09:58+00:00"
+      "checked_at": "2027-01-02T09:48:44+00:00"
     },
     "versions-panel": {
       "tag": "v0.5.3",
@@ -487,15 +487,15 @@
       "asset_sha256": "b2ea2b69d3cc1aa15fb05c01a7668a406b4e76fc3821d1acf928469a7ca6ef75",
       "manifest_sha256": "0381aaa3cf0138221eb5a0432c64797aa86d42246342d60c6a84115971f39475",
       "wasm_sha256": "b63bffaa2adfa44232bdfbd3a96709e00ddca65aae2d4ea1b2cc9a75a1a26f36",
-      "checked_at": "2026-12-03T02:10:05+00:00"
+      "checked_at": "2027-01-02T09:48:44+00:00"
     },
     "wave-lattice-perforated-tube": {
-      "tag": "plugin-v0.1.0",
+      "tag": "plugin-v0.3.0",
       "asset": "wave-lattice-perforated-tube.zip",
-      "asset_sha256": "b41d0a1282de1ab49fc36e56f8fef12ec78da06a95d113ce281e58987f10d9f7",
-      "manifest_sha256": "ed5ca921d460c83c843f7be7541c593edcc71e9501c0e354e6ef04f2ce4c5b53",
-      "wasm_sha256": "483b7029dd5829abf3e94e5d66723511c2265d11b983a19e20fd77106a1ebfe4",
-      "checked_at": "2026-12-03T02:10:09+00:00"
+      "asset_sha256": "4f31acb2bd92520b555baf2dffa4a131ff153dda001ace97a423dbefb451e02a",
+      "manifest_sha256": "99a475f390a5a8559583b4a5317b1a00e5e7ba1d3274eda6f747e2bbd1775019",
+      "wasm_sha256": "aa208743ce4b578eabd7a1383f27a5cb0436b29c4bf911ff6ae50f33f1a97d09",
+      "checked_at": "2027-01-02T09:48:45+00:00"
     },
     "zahnrad": {
       "tag": "v1.4.0",
@@ -503,7 +503,7 @@
       "asset_sha256": "fb5b9050ea6249ec75446b4b1dbd0e3374f71b8a7572261515722c4b7ec31193",
       "manifest_sha256": "ff9fcb60351a72c716523c774a07347b1b26ce106cea20779566702e1561946c",
       "wasm_sha256": "58696a6aa54b2f3571975ca7c5fe9f64cba9ba29be0255b21f1ba81308b134d1",
-      "checked_at": "2026-12-03T02:10:15+00:00"
+      "checked_at": "2027-01-02T09:48:46+00:00"
     },
     "stacked-bridges": {
       "tag": "v1.0.1",
@@ -511,7 +511,7 @@
       "asset_sha256": "bc8fe91a050cdad2ee8396108b72c6be073a88d1c8b346843298486a880037b0",
       "manifest_sha256": "58440458dfeb6e55fd666bccb01f315bdcb887c8963006e82ad55645aefd0666",
       "wasm_sha256": "169d81929eb3f61f72d30c4ffacdef0b13e12717ea43e11c7caea3a59d5d6260",
-      "checked_at": "2026-12-03T02:10:53+00:00"
+      "checked_at": "2027-01-02T09:48:38+00:00"
     }
   }
 }
